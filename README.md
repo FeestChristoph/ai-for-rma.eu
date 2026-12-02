@@ -1,10 +1,10 @@
-# aiforscientists.eu
+# ai-for-rma.eu
 
-Source for [aiforscientists.eu](https://aiforscientists.eu): recipes for giving research tasks to AI agents, with skill briefs that an agent can turn into a version for your own institute.
+Source for [ai-for-rma.eu](https://ai-for-rma.eu): recipes for giving research management and administration tasks to AI agents, with skill briefs that an agent can turn into a version for your own institution.
 
-The site accompanies the Comment "Delegate what you can check: ten lessons on AI agents in research" (Theis, F. J. & Helmholtz Munich Computational Health Center), submitted for publication.
-Recipe *N* follows point *N* of the Comment.
-It is maintained alongside [aiforscience.eu](https://aiforscience.eu), a living record of best practices for agentic AI in science, and each recipe links to the practices it follows.
+The site is adapted from [aiforscientists.eu](https://aiforscientists.eu), which covers the same approach for scientists.
+Examples carried over from there are labelled as coming from research groups.
+Each recipe links to the practices it follows on [aiforscience.eu](https://aiforscience.eu), a living record of best practices for agentic AI in science.
 
 ## Development
 
@@ -20,14 +20,13 @@ Page structure, frontmatter and writing rules are in [CLAUDE.md](CLAUDE.md).
 
 ## Contributing
 
-What to contribute and through which route: [aiforscientists.eu/about/contribute](https://aiforscientists.eu/about/contribute/).
+What to contribute and through which route: [ai-for-rma.eu/about/contribute](https://ai-for-rma.eu/about/contribute/).
 How to work in this repository: [CONTRIBUTING.md](CONTRIBUTING.md).
 Everyone taking part is covered by the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Editors
 
-- Fabian J. Theis (Computational Health Center, Helmholtz Munich)
-- Sebastian Lobentanzer (Computational Health Center, Helmholtz Munich)
+- Christoph Feest (Helmholtz AI, Helmholtz Munich)
 
 ## License
 

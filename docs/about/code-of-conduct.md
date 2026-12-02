@@ -4,7 +4,7 @@ title: Code of conduct
 
 # Code of conduct
 
-AI for Scientists adopts the Contributor Covenant, version 2.1, reproduced in full below.
+AI for RMA adopts the Contributor Covenant, version 2.1, reproduced in full below.
 It applies in the GitHub repository, in GitHub Discussions, in the comment threads under each recipe, and on the AI for Science Google Group.
 The editors act as the community leaders the text refers to.
 
