@@ -17,16 +17,16 @@ The editors decide what is merged.
 2. An editor reviews it in the open, on the issue or pull request.
 3. Merged changes appear on the site at once, with a dated line in the recipe's change history.
 
-A recipe moves to **reproduced** only when a second, independent group has added an example.
+A recipe moves to **reproduced** only when a second, independent team has added an example.
 An error report can add a step to a recipe or move its status back.
 
 ## Disagreement
 
-If groups hold different positions on a recipe, the recipe records the positions and the conditions under which each holds.
+If teams hold different positions on a recipe, the recipe records the positions and the conditions under which each holds.
 How disagreement is expressed is covered by the [code of conduct](code-of-conduct.md).
 
 ## Join the editors
 
-Editors from other institutes are welcome, in particular from wet-lab and clinical groups, which the first recipes cover least.
+Editors from other institutions are welcome, in particular from grants offices, finance, research strategy, and ethics and legal teams.
 Make a contribution first, then say in [Discussions](https://github.com/FeestChristoph/ai-for-rma.eu/discussions) that you want to edit.
 State which recipes you can cover and how much time you have.

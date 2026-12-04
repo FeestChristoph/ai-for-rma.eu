@@ -62,7 +62,7 @@ A person submits the form.
 - Admin and HR staff often do not have access to agents, so only researchers save time.
   A licence costs about €30 per person a month.
 - An agent with access to finance or HR data handles personal data.
-  See [Where to draw the line](../guide/limits.md#handle-with-care).
+  See [Where to draw the line](../guide/limits.md#levels).
 
 <!-- RECIPE_SKILLS -->
 

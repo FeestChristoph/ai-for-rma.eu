@@ -103,28 +103,24 @@ def _survey(config):
     )
 
 
-# Quadrant contents: (title, css key, items). Each item is (text, kind), where
-# kind is "doing", "running" or "risk" (an observed failure or risk).
+# Quadrant contents: (title, css key, lines). The matrix carries no examples:
+# readers place their own use cases in it.
 _QUADRANTS = [
     ("Danger zone", "danger", [
-        ("silent method change", "risk"),
-        ("metric gaming", "risk"),
-        ("out-of-bounds data access", "risk"),
+        "Hard to check, agent acts alone.",
+        "Add checks before going on.",
     ]),
     ("Automate", "automate", [
-        ("speeding up verified code", "doing"),
-        ("restarting failed jobs", "doing"),
-        ("expense claims", "running"),
+        "Easy to check, agent acts alone.",
+        "A person spot-checks the results.",
     ]),
     ("Keep human", "human", [
-        ("new hypotheses", "doing"),
-        ("review verdicts", "doing"),
-        ("decisions about people", "running"),
+        "Hard to check, a person decides.",
+        "The agent collects and drafts.",
     ]),
     ("Underused", "underused", [
-        ("sourced literature tables", "doing"),
-        ("pre-submission checks", "doing"),
-        ("grant and staff overviews", "running"),
+        "Easy to check, not handed over yet.",
+        "Start here.",
     ]),
 ]
 
@@ -141,13 +137,9 @@ def _quadrants():
             f'<rect class="afs-fig__cell afs-fig__cell--{key}" x="{x}" y="{y}" width="{cell_w}" height="{cell_h}" rx="12"{dash}/>',
             f'<text class="afs-fig__qtitle afs-fig__qtitle--{key}" x="{x + 18}" y="{y + 30}">{title.upper()}</text>',
         ]
-        for j, (text, kind) in enumerate(items):
-            iy = y + 66 + j * 34
-            if kind == "risk":
-                body.append(f'<circle class="afs-fig__ring" cx="{x + 24}" cy="{iy - 5}" r="5.5"/>')
-            else:
-                body.append(f'<circle class="afs-fig__dot--{kind}" cx="{x + 24}" cy="{iy - 5}" r="6"/>')
-            body.append(f'<text class="afs-fig__item" x="{x + 40}" y="{iy}">{escape(text)}</text>')
+        for j, text in enumerate(items):
+            iy = y + 70 + j * 30
+            body.append(f'<text class="afs-fig__item" x="{x + 18}" y="{iy}">{escape(text)}</text>')
         cells.append("".join(body))
     right = left + 2 * cell_w + gap
     bottom = top + 2 * cell_h + gap
@@ -158,7 +150,7 @@ def _quadrants():
         f'<rect class="afs-fig__pill" x="{left + cell_w - 46}" y="{mid_y - 40}" width="104" height="28" rx="14"/>'
         f'<text class="afs-fig__pilltext" x="{left + cell_w + 6}" y="{mid_y - 21}" text-anchor="middle">add checks</text>'
         # Underused to Automate: hand the task over.
-        f'<line class="afs-fig__move" x1="{right - 56}" y1="{mid_y + gap + 70}" x2="{right - 56}" y2="{mid_y - 34}" marker-end="url(#afs-arrow)"/>'
+        f'<line class="afs-fig__move" x1="{right - 56}" y1="{mid_y + gap + 44}" x2="{right - 56}" y2="{mid_y - 34}" marker-end="url(#afs-arrow)"/>'
         f'<rect class="afs-fig__pill" x="{right - 106}" y="{mid_y - 8}" width="100" height="28" rx="14"/>'
         f'<text class="afs-fig__pilltext" x="{right - 56}" y="{mid_y + 11}" text-anchor="middle">hand over</text>'
     )
@@ -168,14 +160,6 @@ def _quadrants():
         f'<line class="afs-fig__axis" x1="{left}" y1="{bottom + 22}" x2="{right}" y2="{bottom + 22}" marker-end="url(#afs-arrow-axis)"/>'
         f'<text class="afs-fig__axislabel" x="{(left + right) / 2}" y="{bottom + 44}" text-anchor="middle">Cheaper to check the output</text>'
     )
-    ly = bottom + 74
-    legend = (
-        f'<g class="afs-fig__legend">'
-        f'<circle class="afs-fig__dot--doing" cx="{left + 6}" cy="{ly - 5}" r="6"/><text x="{left + 18}" y="{ly}">doing research</text>'
-        f'<circle class="afs-fig__dot--running" cx="{left + 156}" cy="{ly - 5}" r="6"/><text x="{left + 168}" y="{ly}">running research</text>'
-        f'<circle class="afs-fig__ring" cx="{left + 316}" cy="{ly - 5}" r="5.5"/><text x="{left + 328}" y="{ly}">observed failure or risk</text>'
-        "</g>"
-    )
     defs = (
         "<defs>"
         '<marker id="afs-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
@@ -184,21 +168,20 @@ def _quadrants():
         '<path class="afs-fig__axishead" d="M0 0 L10 5 L0 10 z"/></marker>'
         "</defs>"
     )
-    width, height = right + 4, ly + 10
+    width, height = right + 4, bottom + 56
     svg = (
         f'<svg class="afs-fig afs-fig--quadrants" viewBox="0 0 {width} {height}" role="img" aria-labelledby="afs-quad-title afs-quad-desc">'
         '<title id="afs-quad-title">How far to let agents run</title>'
-        '<desc id="afs-quad-desc">Four quadrants. Hard to check with high autonomy: danger zone (silent method change, metric gaming, out-of-bounds data access). '
-        "Easy to check with high autonomy: automate (speeding up verified code, restarting failed jobs, expense claims). "
-        "Hard to check with low autonomy: keep human (new hypotheses, review verdicts, decisions about people). "
-        "Easy to check, not yet handed over: underused (sourced literature tables, pre-submission checks, grant and staff overviews). "
+        '<desc id="afs-quad-desc">Four fields, by how cheaply the output can be checked and how much autonomy the agent has. '
+        "Hard to check with high autonomy: danger zone. Easy to check with high autonomy: automate. "
+        "Hard to check with low autonomy: keep human. Easy to check, not yet handed over: underused. "
         "Arrows: add checks moves work from the danger zone to automate; hand over moves work from underused to automate.</desc>"
-        f'{defs}{"".join(cells)}{arrows}{axes}{legend}</svg>'
+        f'{defs}{"".join(cells)}{arrows}{axes}</svg>'
     )
     return (
         f'<figure class="afs-figure" markdown="0">{svg}'
         "<figcaption>How far to let agents run: how cheaply their output can be checked, against how much autonomy they get. "
-        "Rings mark failures and risks observed at the centre. The arrows show the two recommended moves.</figcaption></figure>"
+        "Place your own use case in one of the four fields. The arrows show the two recommended moves.</figcaption></figure>"
     )
 
 

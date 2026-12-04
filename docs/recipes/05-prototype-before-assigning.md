@@ -57,7 +57,7 @@ Code quality does not matter at this stage.
 - A prototype can look good and still use test data for training.
   Check the data split first.
 - If every project arrives already tested, students miss the early exploratory work.
-  See [Where to draw the line](../guide/limits.md#students-learning).
+  See [Where to draw the line on aiforscientists.eu](https://aiforscientists.eu/guide/limits/#students-learning).
 
 <!-- RECIPE_SKILLS -->
 

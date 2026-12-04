@@ -1,6 +1,6 @@
 ---
 title: AI for RMA
-description: Recipes for giving research tasks to AI agents, with skill briefs your agent can turn into a version for your own institute.
+description: Recipes for giving research management and administration tasks to AI agents, with skill briefs your agent can turn into a version for your own institution.
 template: home.html
 hide:
   - navigation
@@ -28,7 +28,7 @@ hide:
         <img class="afs-feature-card__graphic" src="assets/img/cards/briefs.svg" alt="" loading="lazy">
       </div>
       <a class="afs-card-title" href="skills/">Skill briefs →</a>
-      <p>Copy a brief, give it to your agent, answer its questions about your institute, and get your own version of the skill.</p>
+      <p>Copy a brief, give it to your agent, answer its questions about your institution, and get your own version of the skill.</p>
     </article>
     <article class="afs-feature-card">
       <div class="afs-feature-card__media">
@@ -43,13 +43,13 @@ hide:
 <section class="afs-section afs-section--involved" id="involved">
   <div class="afs-section__header">
     <h2>Contribute</h2>
-    <p>The first recipes come from one centre. They get better when other groups test them.</p>
+    <p>The first recipes were adapted from research groups. They get better when research offices test them.</p>
   </div>
 
   <div class="afs-involved-grid">
     <article class="afs-involved-card">
       <a class="afs-card-title" href="about/contribute/#add-an-example">Add an example →</a>
-      <p>You used a recipe in your group. Say what worked and what did not.</p>
+      <p>You used a recipe in your office or team. Say what worked and what did not.</p>
     </article>
     <article class="afs-involved-card">
       <a class="afs-card-title" href="about/contribute/#report-an-error">Report an error →</a>

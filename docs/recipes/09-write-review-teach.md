@@ -64,10 +64,10 @@ Only a person can check an argument.
 - A thesis report drafted with an agent from the reviewer's own bullet points was almost identical in structure and wording to the second examiner's report.
   Bullet points alone were not enough. Adding earlier texts as style examples helped.
 - Students' slides are starting to look the same.
-  See [Where to draw the line](../guide/limits.md#sameness).
+  See [Where to draw the line on aiforscientists.eu](https://aiforscientists.eu/guide/limits/#sameness).
 - Students and junior researchers are still building the skills they need to check agents.
   Handing that work to agents can reduce what they learn.
-  See [Where to draw the line](../guide/limits.md#students-learning).
+  See [Where to draw the line on aiforscientists.eu](https://aiforscientists.eu/guide/limits/#students-learning).
 
 <!-- RECIPE_SKILLS -->
 
