@@ -6,7 +6,7 @@
     full recipe sentence. -#}
 {% block htmltitle %}
   {% if page.is_homepage %}
-    <title>{{ config.site_name }}: recipes for giving research tasks to agents</title>
+    <title>{{ config.site_name }}: recipes for giving research management tasks to agents</title>
   {% elif page.meta and page.meta.nav_title %}
     <title>{{ page.meta.nav_title }} - {{ config.site_name }}</title>
   {% elif page.meta and page.meta.title %}
@@ -31,7 +31,7 @@
   <meta property="og:image" content="{{ og_image }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="AI for Scientists: recipes for giving research tasks to agents">
+  <meta property="og:image:alt" content="AI for RMA: recipes for giving research management and administration tasks to agents">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ og_title | e }}">
   <meta name="twitter:description" content="{{ og_desc | e }}">
@@ -39,5 +39,5 @@
 {% endblock %}
 
 {% block announce %}
-  <p class="afs-preview-banner"><strong>Preview.</strong> This site accompanies the Comment "Delegate what you can check: ten lessons on AI agents in research", submitted for publication. Recipes are drafts and will change. <a href="{{ 'about/contribute/' | url }}">Comments and contributions are welcome.</a></p>
+  <p class="afs-preview-banner"><strong>Preview.</strong> This site adapts <a href="https://aiforscientists.eu">aiforscientists.eu</a> for research managers and administrators. Recipes are drafts and will change. <a href="{{ 'about/contribute/' | url }}">Comments and contributions are welcome.</a></p>
 {% endblock %}

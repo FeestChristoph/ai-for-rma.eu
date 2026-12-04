@@ -1,5 +1,5 @@
 {#-
-  Single-level header for aiforscientists.eu.
+  Single-level header for ai-for-rma.eu.
   Based on Material for MkDocs' default header partial, with a small custom
   pill navigation added between the title and search (pattern from the
   BioCypher documentation site).
@@ -22,6 +22,10 @@
     <div class="afs-header-nav" aria-label="Community">
       <a href="{{ 'skills/' | url }}" {% if page and page.url.startswith('skills') %}aria-current="page"{% endif %}>Skills</a>
       <a href="{{ 'about/contribute/' | url }}" {% if page and page.url.startswith('about/contribute') %}aria-current="page"{% endif %}>Contribute</a>
+      <a href="https://aiforscientists.eu" target="_blank" rel="noopener noreferrer">
+        For scientists
+        <span class="afs-header-nav__ext" aria-hidden="true">{% include ".icons/material/open-in-new.svg" %}</span>
+      </a>
       <a href="https://aiforscience.eu" target="_blank" rel="noopener noreferrer">
         Practices
         <span class="afs-header-nav__ext" aria-hidden="true">{% include ".icons/material/open-in-new.svg" %}</span>

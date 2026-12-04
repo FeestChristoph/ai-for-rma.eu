@@ -1,5 +1,5 @@
 ---
-title: AI for Scientists
+title: AI for RMA
 description: Recipes for giving research tasks to AI agents, with skill briefs your agent can turn into a version for your own institute.
 template: home.html
 hide:

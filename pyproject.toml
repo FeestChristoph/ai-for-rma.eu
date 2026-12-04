@@ -1,7 +1,7 @@
 [project]
-name = "aiforscientists-eu"
+name = "ai-for-rma-eu"
 version = "0.1.0"
-description = "Source for aiforscientists.eu (demo)"
+description = "Source for ai-for-rma.eu (preview)"
 requires-python = ">=3.11"
 dependencies = [
     "mkdocs-material>=9.6",

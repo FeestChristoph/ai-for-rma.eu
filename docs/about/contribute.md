@@ -4,7 +4,7 @@ title: Contribute
 
 # Contribute
 
-Everything on this site is maintained in a [public GitHub repository](https://github.com/slolab/aiforscientists.eu).
+Everything on this site is maintained in a [public GitHub repository](https://github.com/FeestChristoph/ai-for-rma.eu).
 Anyone can contribute.
 The first recipes come from one centre, so examples and errors from other groups are the most useful input the site gets.
 
@@ -15,14 +15,14 @@ The first recipes come from one centre, so examples and errors from other groups
 You used a recipe in your group.
 Say what you did, how you checked the output, and what worked or did not.
 An example from a second group changes a recipe's status from **tried** to **reproduced**.
-[Add an example](https://github.com/slolab/aiforscientists.eu/issues/new?template=add-example.yml)
+[Add an example](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new?template=add-example.yml)
 
 ### Report an error { #report-an-error }
 
 An agent made an error that others should know about.
 Say what happened, how it was found, and what would have prevented it.
 Names and details are removed by default.
-[Report an error](https://github.com/slolab/aiforscientists.eu/issues/new?template=report-error.yml)
+[Report an error](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new?template=report-error.yml)
 
 ### Contribute a skill { #contribute-a-skill }
 
@@ -35,36 +35,30 @@ There are two kinds of skill contribution.
   [What a brief contains](../skills/index.md#what-a-brief-contains) lists the sections.
   Remove internal paths, names, credentials and institute forms.
 
-[Submit a skill](https://github.com/slolab/aiforscientists.eu/issues/new?template=submit-skill.yml)
+[Submit a skill](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new?template=submit-skill.yml)
 
 ### Propose a recipe { #propose-a-recipe }
 
 You give a task to an agent and the results hold up.
 Describe the steps, how you check the output, and what went wrong.
-[Propose a recipe](https://github.com/slolab/aiforscientists.eu/issues/new?template=propose-recipe.yml)
+[Propose a recipe](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new?template=propose-recipe.yml)
 
 ### Disagree with a recipe { #disagree }
 
 A recipe does not work in your setting.
 Say where and why.
 Cases where a recipe failed carry the most weight.
-[Disagree with a recipe](https://github.com/slolab/aiforscientists.eu/issues/new?template=challenge-recipe.yml)
+[Disagree with a recipe](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new?template=challenge-recipe.yml)
 
 ### Discuss
 
 Each recipe and each skill has a discussion thread at the bottom of its page.
-For anything open-ended, use [GitHub Discussions](https://github.com/slolab/aiforscientists.eu/discussions).
-
-### No GitHub account?
-
-Write to the [AI for Science Google Group](https://groups.google.com/g/aiforscience) at [aiforscience@googlegroups.com](mailto:aiforscience@googlegroups.com), and start the subject with "aiforscientists".
-The group is shared with [aiforscience.eu](https://aiforscience.eu).
-The editors carry what you send into the site, with attribution unless you ask otherwise.
+For anything open-ended, use [GitHub Discussions](https://github.com/FeestChristoph/ai-for-rma.eu/discussions).
 
 ### Edit directly
 
 Every page has an edit button that opens a pull request.
-[CONTRIBUTING.md](https://github.com/slolab/aiforscientists.eu/blob/main/CONTRIBUTING.md) covers working in the repository: the checks to run, the branch convention, and the licence your contribution carries.
+[CONTRIBUTING.md](https://github.com/FeestChristoph/ai-for-rma.eu/blob/main/CONTRIBUTING.md) covers working in the repository: the checks to run, the branch convention, and the licence your contribution carries.
 
 ## Writing rules
 

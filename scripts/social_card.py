@@ -39,9 +39,9 @@ HTML = f"""<!doctype html>
   p {{ margin: 0; font-size: 30px; color: #e2cbbd; }}
   .url {{ color: #f2a27f; font-weight: 700; }}
 </style></head><body>
-  <div class="brand">{LOGO}<span>AI for Scientists</span></div>
+  <div class="brand">{LOGO}<span>AI for RMA</span></div>
   <h1>Delegate what<br>you can check.</h1>
-  <p>Recipes for giving research tasks to agents. <span class="url">aiforscientists.eu</span></p>
+  <p>Recipes for research managers and administrators. <span class="url">ai-for-rma.eu</span></p>
 </body></html>"""
 
 with tempfile.TemporaryDirectory() as tmp:

@@ -1,10 +1,9 @@
 # Contributing
 
 What to contribute, and through which route, is on the site:
-[aiforscientists.eu/about/contribute](https://aiforscientists.eu/about/contribute/).
+[ai-for-rma.eu/about/contribute](https://ai-for-rma.eu/about/contribute/).
 Issue templates for adding an example, reporting an error, contributing a skill, proposing a recipe and disagreeing with one;
-[Discussions](https://github.com/slolab/aiforscientists.eu/discussions) for anything open-ended;
-the [AI for Science Google Group](https://groups.google.com/g/aiforscience) (aiforscience@googlegroups.com, subject starting with "aiforscientists") if you do not use GitHub.
+[Discussions](https://github.com/FeestChristoph/ai-for-rma.eu/discussions) for anything open-ended.
 
 This file covers working in the repository.
 
@@ -32,8 +31,8 @@ The [pull request template](.github/pull_request_template.md) lists what a revie
 ## Names and confidential material
 
 Examples are published without names unless the contributor asks to be named.
-Never commit personal data, patient data, confidential results, manuscripts under review, or institute-internal forms.
-Manuscript drafts (`*.docx`, `*.pdf`) are ignored by git for this reason.
+Never commit personal data, patient data, confidential results, manuscripts or proposals under review, contracts, or institute-internal forms.
+Manuscript and proposal drafts (`*.docx`, `*.pdf`) are ignored by git for this reason.
 
 ## Licensing your contribution
 

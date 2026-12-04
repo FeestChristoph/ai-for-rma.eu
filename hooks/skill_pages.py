@@ -23,7 +23,7 @@ import yaml
 PAGE = "<!-- SKILL_PAGE -->"
 TABLE = "<!-- SKILL_TABLE -->"
 SKILL_PAGE = re.compile(r"skills/(?!index\.md$)[^/]+\.md$")
-SITE = "https://aiforscientists.eu"
+SITE = "https://ai-for-rma.eu"
 
 CHECK_LABELS = {
     "machine": "Machine-checkable",

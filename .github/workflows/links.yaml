@@ -65,7 +65,7 @@ jobs:
             --timeout 30
             --accept 200,201,202,204,206,301,302,303,307,308,403,429
             --root-dir ${{ github.workspace }}/site
-            --exclude 'https://aiforscientists\.eu'
-            --exclude 'https://github\.com/slolab/aiforscientists\.eu/edit/'
+            --exclude 'https://ai-for-rma\.eu'
+            --exclude 'https://github\.com/FeestChristoph/ai-for-rma\.eu/edit/'
             'site/**/*.html'
           fail: true

@@ -1,9 +1,10 @@
-site_name: AI for Scientists
-site_url: https://aiforscientists.eu
+site_name: AI for RMA
+site_url: https://ai-for-rma.eu
 site_description: >-
-  Recipes and skills for giving research tasks to agents.
-repo_url: https://github.com/slolab/aiforscientists.eu
-repo_name: slolab/aiforscientists.eu
+  Recipes and skills for giving research management and administration tasks
+  to agents.
+repo_url: https://github.com/FeestChristoph/ai-for-rma.eu
+repo_name: FeestChristoph/ai-for-rma.eu
 edit_uri: edit/main/docs/
 
 # Skill pages are reached from the Skills overview, not the nav.
@@ -75,7 +76,6 @@ nav:
   - Recipes:
       # Recipe labels come from each page's frontmatter `nav_title`
       # (applied by hooks/recipe_pages.py); only ordering lives here.
-      # Recipe N follows point N of the Comment "Delegate what you can check".
       - "All recipes": recipes/index.md
       - recipes/01-make-materials-accessible.md
       - recipes/02-establish-guardrails.md
@@ -104,11 +104,11 @@ extra:
   # giscus comment threads under each recipe (overrides/partials/comments.html).
   # Empty ids switch the threads off. The ids come from https://giscus.app.
   giscus:
-    repo: slolab/aiforscientists.eu
-    repo_id: R_kgDOUrd0KQ
+    repo: FeestChristoph/ai-for-rma.eu
+    repo_id: R_kgDOWEsTAA
     category: Recipe comments
-    category_id: DIC_kwDOUrd0Kc4DKAGZ
+    category_id: DIC_kwDOWEsTAM4DMhXV
 
 copyright: >-
-  © 2026 AI for Scientists contributors. Content licensed
+  © 2026 AI for RMA contributors. Content licensed
   <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.

@@ -1,8 +1,11 @@
-# aiforscientists.eu
+# ai-for-rma.eu
 
-Source for the AI for Scientists website: recipes and skill briefs for giving research tasks to agents.
+Source for the AI for RMA website: recipes and skill briefs for giving research management and administration tasks to agents.
+Audience: pre-award and grants office, post-award and finance, strategy and reporting, ethics, data protection and legal.
 MkDocs Material, deployed to GitHub Pages from `main` (`.github/workflows/docs.yaml`).
-Sister site: aiforscience.eu (`../aiforscience.eu`), whose theme this site copies.
+Adapted from aiforscientists.eu (github.com/slolab/aiforscientists.eu), which copies the theme of aiforscience.eu.
+Both are sister sites, linked in the header and footer.
+There is no mailing list yet; contact goes through GitHub Discussions.
 
 ## Commands
 
@@ -18,10 +21,11 @@ Sister site: aiforscience.eu (`../aiforscience.eu`), whose theme this site copie
 - Short declarative sentences. Every word carries information.
 - One sentence per source line, blank line between paragraphs.
 - Examples carry no names or identifying details unless the contributor asked to be named.
+- Examples carried over from aiforscientists.eu are labelled as coming from a research group.
 
 ## Recipes (docs/recipes/NN-slug.md)
 
-Recipe NN follows point NN of the Comment "Delegate what you can check: ten lessons on AI agents in research".
+Recipes have their own numbering, independent of the Comment behind aiforscientists.eu.
 New recipes from contributors get the next free number.
 
 ```yaml
@@ -90,4 +94,4 @@ A brief contains no internal paths, names, credentials or institute forms.
 
 - Content changes go through PRs to `main`. CI runs a strict build; a weekly job checks external links.
 - Never push to `main` directly: a push deploys the site.
-- Manuscript drafts (`*.docx`, `*.pdf`) stay out of git.
+- Manuscript and proposal drafts (`*.docx`, `*.pdf`) stay out of git.

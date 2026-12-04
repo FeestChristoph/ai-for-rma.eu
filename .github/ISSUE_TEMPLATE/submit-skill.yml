@@ -37,7 +37,7 @@ body:
     id: brief
     attributes:
       label: The brief (for a new brief)
-      description: Purpose, inputs, output, steps, local details (questions only a local user can answer), never, how to check the output, test case. See https://aiforscientists.eu/skills/#what-a-brief-contains
+      description: Purpose, inputs, output, steps, local details (questions only a local user can answer), never, how to check the output, test case. See https://ai-for-rma.eu/skills/#what-a-brief-contains
       render: markdown
     validations:
       required: false

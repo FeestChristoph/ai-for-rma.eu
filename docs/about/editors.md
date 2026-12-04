@@ -9,12 +9,11 @@ The editors decide what is merged.
 
 ## Editors
 
-- Fabian J. Theis (Computational Health Center, Helmholtz Munich)
-- Sebastian Lobentanzer (Computational Health Center, Helmholtz Munich)
+- Christoph Feest (Helmholtz AI, Helmholtz Munich)
 
 ## How changes happen
 
-1. A change is proposed through an [issue template](https://github.com/slolab/aiforscientists.eu/issues/new/choose), a comment under a recipe, [Discussions](https://github.com/slolab/aiforscientists.eu/discussions), the [Google Group](https://groups.google.com/g/aiforscience), or a pull request.
+1. A change is proposed through an [issue template](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new/choose), a comment under a recipe, [Discussions](https://github.com/FeestChristoph/ai-for-rma.eu/discussions), or a pull request.
 2. An editor reviews it in the open, on the issue or pull request.
 3. Merged changes appear on the site at once, with a dated line in the recipe's change history.
 
@@ -29,5 +28,5 @@ How disagreement is expressed is covered by the [code of conduct](code-of-conduc
 ## Join the editors
 
 Editors from other institutes are welcome, in particular from wet-lab and clinical groups, which the first recipes cover least.
-Make a contribution first, then say in [Discussions](https://github.com/slolab/aiforscientists.eu/discussions) or on the Google Group that you want to edit.
+Make a contribution first, then say in [Discussions](https://github.com/FeestChristoph/ai-for-rma.eu/discussions) that you want to edit.
 State which recipes you can cover and how much time you have.
