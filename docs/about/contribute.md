@@ -6,15 +6,15 @@ title: Contribute
 
 Everything on this site is maintained in a [public GitHub repository](https://github.com/FeestChristoph/ai-for-rma.eu).
 Anyone can contribute.
-The first recipes come from one centre, so examples and errors from other groups are the most useful input the site gets.
+The first recipes were adapted from research groups, so examples and errors from research offices are the most useful input the site gets.
 
 ## Ways to contribute
 
 ### Add an example { #add-an-example }
 
-You used a recipe in your group.
+You used a recipe in your office or team.
 Say what you did, how you checked the output, and what worked or did not.
-An example from a second group changes a recipe's status from **tried** to **reproduced**.
+An example from a second, independent team changes a recipe's status from **tried** to **reproduced**.
 [Add an example](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new?template=add-example.yml)
 
 ### Report an error { #report-an-error }
@@ -28,12 +28,12 @@ Names and details are removed by default.
 
 There are two kinds of skill contribution.
 
-- **A local version of an existing brief.** You built a skill from one of the [briefs](../skills/index.md) and it works at your institute.
+- **A local version of an existing brief.** You built a skill from one of the [briefs](../skills/index.md) and it works at your institution.
   Share a link, and it is listed on the skill's page as an example for others.
 - **A new brief.** You have a skill that others could use.
   Write it as a brief: the general steps, and the questions only a local user can answer.
   [What a brief contains](../skills/index.md#what-a-brief-contains) lists the sections.
-  Remove internal paths, names, credentials and institute forms.
+  Remove internal paths, names, credentials and institutional forms.
 
 [Submit a skill](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new?template=submit-skill.yml)
 

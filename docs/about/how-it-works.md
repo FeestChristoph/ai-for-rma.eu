@@ -11,7 +11,7 @@ title: How recipes work
 | Summary | The recipe in two or three sentences. |
 | Steps | Numbered steps to follow. |
 | How to check the output | Who or what checks the result, and how long it takes. |
-| Examples | Examples from groups that use the recipe, with names and details removed. |
+| Examples | Examples from teams that use the recipe, with names and details removed. Examples carried over from aiforscientists.eu are marked as coming from a research group. |
 | Known problems | Errors seen so far, linked to [What went wrong](../recipes/failures.md). |
 | Skills | Skill briefs for the recipe, from the [list of skills](../skills/index.md). |
 | Related practices | The practices on [aiforscience.eu](https://aiforscience.eu) that the recipe follows. |
@@ -24,15 +24,15 @@ The box "About this recipe" shows the stage (prepare for agents, think with agen
 | Status | Meaning |
 |---|---|
 | <span class="afs-badge afs-badge--draft">draft</span> | Proposed, but not yet in regular use by the contributor. |
-| <span class="afs-badge afs-badge--tried">tried</span> | In regular use by at least one group. |
-| <span class="afs-badge afs-badge--reproduced">reproduced</span> | Used by a second, independent group, which added its own example to the page. |
+| <span class="afs-badge afs-badge--tried">tried</span> | In regular use by at least one team. |
+| <span class="afs-badge afs-badge--reproduced">reproduced</span> | Used by a second, independent team, which added its own example to the page. |
 
-A recipe becomes **reproduced** only when another group adds an example.
+A recipe becomes **reproduced** only when another team adds an example.
 An error report can add a step to a recipe or change its status back.
 
 ## Numbering
 
-Recipe *N* follows point *N* of the Comment "Delegate what you can check" (see [The idea](concept.md)).
+Recipes are numbered in the order a team meets them, from preparing for agents to implementing with them.
 New recipes from contributors get the next free number.
 
 ## Review
