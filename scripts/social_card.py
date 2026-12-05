@@ -40,7 +40,7 @@ HTML = f"""<!doctype html>
   .url {{ color: #f2a27f; font-weight: 700; }}
 </style></head><body>
   <div class="brand">{LOGO}<span>AI for RMA</span></div>
-  <h1>Delegate what<br>you can check.</h1>
+  <h1>Using agents in<br>research management.</h1>
   <p>Recipes for research managers and administrators. <span class="url">ai-for-rma.eu</span></p>
 </body></html>"""
 
