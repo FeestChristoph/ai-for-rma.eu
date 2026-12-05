@@ -1699,20 +1699,22 @@ a.afs-nav-card:focus-visible {
  * with no number; the active practice is highlighted.
  * ------------------------------------------------------------------ */
 
-/* Shorthand: BP = the Best Practices section item. */
+/* The first two sections (Quick tools, Recipes) are forced open on desktop,
+   with an uppercase header. Only Recipes (the second) carries numbers and the
+   greyed failures log. */
 @media screen and (min-width: 76.25em) {
   .md-sidebar--primary {
     height: auto !important;
   }
   /* Force the section's expanded state (Material collapses via grid-template-rows
      + visibility, not display, so those must be overridden). */
-  .md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav {
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav {
     grid-template-rows: minmax(0, 1fr) !important;
     opacity: 1 !important;
     visibility: visible !important;
     transform: none !important;
   }
-  .md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav__link {
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav__link {
     cursor: default;
     color: var(--afs-muted);
     font-size: 0.62rem;
@@ -1720,10 +1722,10 @@ a.afs-nav-card:focus-visible {
     letter-spacing: 0.1em;
     text-transform: uppercase;
   }
-  .md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav__link .md-nav__icon {
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav__link .md-nav__icon {
     display: none;
   }
-  .md-nav--primary > .md-nav__list > .md-nav__item:first-child {
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) {
     margin-bottom: 0.7rem;
     padding-bottom: 0.7rem;
     border-bottom: 1px solid var(--afs-line);
@@ -1737,21 +1739,21 @@ a.afs-nav-card:focus-visible {
 
 /* Drop the nested list's default 0.6rem indent so the practices (and their
    numbers) line up with the "BEST PRACTICES" header. */
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav > .md-nav__list {
   counter-reset: afs-bp;
   padding-left: 0;
 }
 
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list > .md-nav__item:not(:last-child) {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) > .md-nav > .md-nav__list > .md-nav__item:not(:last-child) {
   counter-increment: afs-bp;
 }
 
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list > .md-nav__item:not(:last-child) > .md-nav__link {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav > .md-nav__list > .md-nav__item > .md-nav__link {
   position: relative;
   padding-left: 1.5rem;
 }
 
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list > .md-nav__item:not(:last-child) > .md-nav__link::before {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) > .md-nav > .md-nav__list > .md-nav__item:not(:last-child) > .md-nav__link::before {
   content: counter(afs-bp);
   position: absolute;
   left: 0;
@@ -1764,14 +1766,14 @@ a.afs-nav-card:focus-visible {
 }
 
 /* Failures log (last item): greyed, no number, title aligned with the practices. */
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list > .md-nav__item:last-child > .md-nav__link {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) > .md-nav > .md-nav__list > .md-nav__item:last-child > .md-nav__link {
   padding-left: 1.5rem;
   color: var(--afs-muted);
 }
 
 /* Reserve the active bar's width and add right breathing room on every practice
    and failures link, so activating an item never changes the wrapping. */
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list > .md-nav__item > .md-nav__link {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav > .md-nav__list > .md-nav__item > .md-nav__link {
   padding-right: 0.9rem;
   border-right: 3px solid transparent;
 }
@@ -1779,7 +1781,7 @@ a.afs-nav-card:focus-visible {
 /* Active practice: soft fill, accent bar on the right, accent-dark text. The
    weight is left unchanged so the label metrics (and wrapping) do not shift on
    activation. */
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list > .md-nav__item > .md-nav__link--active {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav > .md-nav__list > .md-nav__item > .md-nav__link--active {
   border-right-color: var(--afs-accent);
   background: var(--afs-soft);
   color: var(--afs-accent-dark);

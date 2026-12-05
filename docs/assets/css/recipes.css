@@ -159,17 +159,17 @@
   }
 }
 
-/* "The ten lessons" overview opens the Recipes nav section. It takes no number,
+/* The overview page opens the Quick tools and Recipes nav sections. It takes no number,
    so recipe N shows as N; styled like the failures log at the end. */
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list > .md-nav__item:first-child {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav > .md-nav__list > .md-nav__item:first-child {
   counter-increment: none;
 }
 
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list > .md-nav__item:first-child > .md-nav__link::before {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav > .md-nav__list > .md-nav__item:first-child > .md-nav__link::before {
   content: none;
 }
 
-.md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav > .md-nav__list > .md-nav__item:first-child > .md-nav__link:not(.md-nav__link--active) {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(-n+2) > .md-nav > .md-nav__list > .md-nav__item:first-child > .md-nav__link:not(.md-nav__link--active) {
   color: var(--afs-muted);
 }
 
