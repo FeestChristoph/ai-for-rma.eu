@@ -4,7 +4,7 @@ nav_title: "Pin down the method"
 recipe_icon: pin-outline
 try: "Write the specification, including the evaluation, before any code, and have a second person read the evaluation code."
 recipe_id: R-08
-status: tried
+status: draft
 stage: Implement with agents
 verifiability: Hard to verify
 autonomy: Implements a written specification in small steps; a second person reviews the evaluation
@@ -65,7 +65,8 @@ Each change is small enough to read in full.
 
 ## Change history
 
+- 2026-12-05: Taken off ai-for-rma.eu; kept in drafts/ for later adaptation.
 - 2026-10-30: Renumbered to follow point 8 of the submitted Comment (formerly "Review methods, limit file access").
-  The sandbox and folder-permission steps moved to [recipe 2](02-establish-guardrails.md).
+  The sandbox and folder-permission steps moved to [Establish guardrails](03-establish-guardrails.md).
 - 2026-10-28: Updated to match the presubmission draft of the Comment.
 - 2026-09-25: First draft, from the first round-table.

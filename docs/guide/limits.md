@@ -53,7 +53,7 @@ The level of an agent's work is the highest level it can reach, not the level of
 
 - Give an agent access only to the folders and systems the task needs.
 - Check what is stored in its memory and project files, and clean them up.
-- See [Establish guardrails](../recipes/02-establish-guardrails.md).
+- See [Establish guardrails](../recipes/03-establish-guardrails.md).
 
 ## Results have a level too { #results }
 

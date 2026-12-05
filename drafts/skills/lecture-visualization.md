@@ -3,7 +3,7 @@ title: lecture-visualization
 skill: lecture-visualization
 status: brief
 comments: true
-recipe: 09-write-review-teach
+recipe: 05-write-review-teach
 check_level: expert
 does: Builds small interactive web pages that let students explore the algorithms discussed in a lecture.
 inputs:

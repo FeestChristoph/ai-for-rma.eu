@@ -3,29 +3,32 @@ title: pre-submission-check
 skill: pre-submission-check
 status: brief
 comments: true
-recipe: 09-write-review-teach
+recipe: 05-write-review-teach
 check_level: machine
-does: Checks a manuscript against the journal's author guidelines and lists what is missing.
+does: Checks a proposal or report against the call's or funder's formal requirements and lists what is missing.
 inputs:
-- The manuscript, with figures, tables and supplements.
-- The journal's author guidelines for the article type.
+- The proposal or report, with annexes, budget and Gantt chart.
+- The call text and the funder's guidelines or report template.
 outputs:
-- 'A checklist with one line per guideline item: met, not met, or unclear, with the location in the manuscript.'
-- A list of required statements and files that are missing.
+- 'A checklist with one line per requirement: met, not met, or unclear, with the location in the document.'
+- A list of required annexes, signatures and declarations that are missing.
+- A list of inconsistencies between milestones, deliverables, timelines and the budget.
 steps:
-- 'Extract every checkable requirement from the guidelines: word and reference limits, sections, statements, figure formats, data and code availability.'
-- Check the manuscript against each requirement.
-- Quote the guideline for each item that is not met.
-- List required declarations, such as competing interests and AI use.
+- 'Extract every checkable requirement from the call and guidelines: page and character limits, required sections and annexes, budget limits, eligibility rules, declarations.'
+- Check the document against each requirement.
+- Cross-check milestones, deliverables and dates between the text, the Gantt chart and the budget.
+- Quote the call or guideline for each item that is not met.
+- List required declarations, such as ethics, data management and AI use.
 local:
-- Which journals and article types do you submit to most often?
-- Where do you keep manuscripts, and in which format (Word, LaTeX, Markdown)?
-- Which institutional requirements apply, such as affiliation wording, funder acknowledgements or open-access policies?
+- Which funders and call types does your office support most often?
+- Where are proposals and reports kept, and in which format?
+- Which institutional requirements apply, such as signature rules, overhead rates or internal deadlines before the funder's deadline?
 never:
-- Never upload a manuscript to a service whose terms do not allow it.
+- Never upload a proposal to a tool whose contract does not cover confidential documents.
 - Never rewrite the scientific content; report, do not edit.
-check: Each item names the guideline it comes from, so a person can check it in seconds.
-test: A published paper from your group, checked against the guidelines of the journal that published it. Expect few or no missing items.
+- Never submit anything.
+check: Each item names the requirement it comes from, so a person can check it in seconds.
+test: A funded proposal checked against the call it was submitted to. Expect few or no missing items.
 ---
 
 <!-- SKILL_PAGE -->

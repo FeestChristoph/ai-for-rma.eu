@@ -4,12 +4,12 @@ nav_title: "Literature as data and sparring partner"
 recipe_icon: book-open-page-variant-outline
 try: "Load your field's papers and your newest results into one workspace, and ask for a source behind every answer."
 recipe_id: R-04
-status: tried
+status: draft
 stage: Think with agents
 verifiability: Expert-checkable
 autonomy: Extracts with sources; a person checks a sample
 first_added: 2026-09-25
-last_reviewed: 2026-10-30
+last_reviewed: 2026-12-05
 skills:
   - name: literature-to-table
     does: extracts values from papers into a table, with the source and page for every value.
@@ -27,6 +27,8 @@ comments: true
 <!-- RECIPE_TITLE -->
 
 ## Summary
+
+This recipe comes from research groups and is kept as they wrote it.
 
 Agents can extract data from papers and old experiments into tables, with the source of each value.
 Examples are gene signatures, sequences and assay results.
@@ -52,11 +54,11 @@ When the agent answers questions, the expert judges each answer.
 
 ## Examples
 
-- Disease signatures were extracted into tables linked to the papers.
+- From a research group: disease signatures were extracted into tables linked to the papers.
   Some older signatures turned out to reflect a confounder that was not known when they were published.
-- Small studies from past decades contain many data points that were never combined.
-- A group reanalysed old phenotyping data, and the results became a conference keynote.
-- A clinician-scientist loaded almost all papers in their field, with supplements, and recent results from their lab.
+- From a research group: small studies from past decades contain many data points that were never combined.
+- From a research group: a group reanalysed old phenotyping data, and the results became a conference keynote.
+- From a research group: a clinician-scientist loaded almost all papers in their field, with supplements, and recent results from their lab.
   Their questions to the agent produced new hypotheses and changed their research plans.
 
 ## Known problems
@@ -77,6 +79,8 @@ When the agent answers questions, the expert judges each answer.
 
 ## Change history
 
+- 2026-12-05: Kept as written by research groups, and marked as such.
+  Status set to draft until a research office reports an example.
 - 2026-10-30: Renumbered to follow point 4 of the submitted Comment.
 - 2026-10-28: Updated to match the presubmission draft of the Comment.
 - 2026-09-25: Updated to match the first full draft of the Comment.
