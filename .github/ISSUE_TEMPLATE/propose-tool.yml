@@ -1,0 +1,46 @@
+name: Propose a quick tool
+description: Instructions for a chat assistant that work for a small task.
+title: "[Quick tool] "
+labels: ["tool-proposal", "triage"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: What the tool does, in a few words
+      placeholder: 'e.g. "Summarise a call for proposals"'
+    validations:
+      required: true
+  - type: textarea
+    id: io
+    attributes:
+      label: Input and output
+      description: What you paste or attach, and what comes back.
+    validations:
+      required: true
+  - type: textarea
+    id: instructions
+    attributes:
+      label: The instructions
+      description: Remove names, internal details and anything confidential.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How to check the output
+    validations:
+      required: true
+  - type: textarea
+    id: problems
+    attributes:
+      label: What went wrong so far
+    validations:
+      required: false
+  - type: textarea
+    id: setting
+    attributes:
+      label: Your setting
+      description: Which assistant and model you used, and how often you have used the tool.
+    validations:
+      required: true

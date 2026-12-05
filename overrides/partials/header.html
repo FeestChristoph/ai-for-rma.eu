@@ -16,7 +16,8 @@
       <span class="afs-header-brand">{{ config.site_name }}</span>
     </a>
 
-    {#- Primary entry point: the recipes, next to the title. -#}
+    {#- Primary entry points: quick tools and recipes, next to the title. -#}
+    <a class="afs-header-practices" href="{{ 'tools/' | url }}" {% if page and page.url.startswith('tools/') %}aria-current="page"{% endif %}>Quick tools</a>
     <a class="afs-header-practices" href="{{ 'recipes/' | url }}" {% if page and page.url.startswith('recipes/') %}aria-current="page"{% endif %}>Recipes</a>
 
     <div class="afs-header-nav" aria-label="Community">

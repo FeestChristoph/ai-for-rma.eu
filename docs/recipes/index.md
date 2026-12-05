@@ -11,6 +11,8 @@ Examples carried over from there are marked as coming from a research group.
 The list grows as research offices add recipes and examples.
 The recipes follow the order in which a team meets them: preparing for agents, thinking with them and implementing with them.
 
+Not using agents yet? Start with a [quick tool](../tools/index.md): instructions you copy into any chat assistant.
+
 <!-- RECIPE_GRID -->
 
 ## The rule behind them

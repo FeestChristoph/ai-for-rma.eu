@@ -36,6 +36,8 @@ For a large institution, that means reading over a hundred publication lists and
 An agent can do the search, the reading and the first draft.
 People choose, approve and confirm.
 
+To try it on one paper without an agent, use the quick tool [Paper to slide](../tools/paper-to-slide.md).
+
 ## Steps
 
 1. Put the researchers in one shared list: name and research centre or department.
@@ -84,4 +86,5 @@ A slide counts as final only when it is approved and confirmed.
 
 ## Change history
 
+- 2026-12-05: Linked the quick tool Paper to slide.
 - 2026-12-05: New recipe, from a research management team's own practice.

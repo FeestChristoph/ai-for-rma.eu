@@ -94,6 +94,10 @@ extra_javascript:
   - assets/js/card_landscape.js
 
 nav:
+  - Quick tools:
+      - "All quick tools": tools/index.md
+      - tools/plain-style.md
+      - tools/paper-to-slide.md
   - Recipes:
       # Recipe labels come from each page's frontmatter `nav_title`
       # (applied by hooks/recipe_pages.py); only ordering lives here.

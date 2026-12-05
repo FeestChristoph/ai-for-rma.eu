@@ -37,6 +37,12 @@ There are two kinds of skill contribution.
 
 [Submit a skill](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new?template=submit-skill.yml)
 
+### Propose a quick tool { #propose-a-quick-tool }
+
+You use instructions in a chat assistant that work for a small task, and the output is easy to check.
+Share the instructions, what goes in and comes out, and how you check the result.
+[Propose a quick tool](https://github.com/FeestChristoph/ai-for-rma.eu/issues/new?template=propose-tool.yml)
+
 ### Propose a recipe { #propose-a-recipe }
 
 You give a task to an agent and the results hold up.
