@@ -18,8 +18,12 @@ Often one links to the recipe or skill that takes the same task further, with an
    Your institution decides which [information level](../guide/limits.md#levels) may go into which [tool](../guide/limits.md#tools).
    Without an approved institutional tool, paste only public material, such as a published paper or a draft for a press release.
 2. Open the tool's page and copy its instructions.
-3. Paste them into the chat, add your text or attach your PDF, and send.
-4. Check the output as the page says.
+3. Check your input.
+   The output is only as good as what goes in: use the current version of a text, complete and correct.
+4. Paste the instructions into the chat, add your text or attach your PDF, and send.
+5. Check the output as the page says.
+   Each page says who can check it.
+   If you could not judge the output yourself, ask someone who can.
 
 ## List of quick tools
 

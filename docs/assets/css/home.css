@@ -1652,6 +1652,11 @@ body {
   text-decoration: none;
 }
 
+/* Two stacked cards: keep them close together. */
+.afs-nav-card + .afs-nav-card {
+  margin-top: -0.6rem;
+}
+
 a.afs-nav-card:hover,
 a.afs-nav-card:focus-visible {
   border-color: var(--afs-accent);

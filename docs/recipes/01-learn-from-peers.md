@@ -63,6 +63,8 @@ After three months, ask members who uses AI every week, and for what.
   Keep the floor open to everyone who wants to share.
 - Use cases presented once are forgotten.
   Document them in a shared repository.
+- A guild works best where leaders treat AI as support for staff.
+  Where staff fear that AI will be used to cut jobs, they use it behind closed doors, and the guild stays empty.
 
 <!-- RECIPE_SKILLS -->
 
@@ -70,6 +72,7 @@ After three months, ask members who uses AI every week, and for what.
 
 ## Change history
 
+- 2026-12-05: Added the role of leadership to the known problems, from feedback by a research manager.
 - 2026-12-05: Renumbered to recipe 1 (formerly 3).
 - 2026-12-05: Adapted for research managers and administrators, around an AI guild.
   Removed the examples from research groups and the skill package-to-skill.

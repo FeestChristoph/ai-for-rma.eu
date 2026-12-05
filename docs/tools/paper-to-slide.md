@@ -10,6 +10,7 @@ Turns one paper into one highlight slide: a plain title, the goal, the method, t
 - **Input:** a paper as PDF.
 - **Output:** the slide text, with the page of every number used.
   Assistants that can create files also return the slide as a file.
+- **Who can check it:** someone who can read papers in the field, and an author of the paper before the slide is used.
 
 ## Instructions to copy
 

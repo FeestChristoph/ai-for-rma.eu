@@ -9,7 +9,7 @@ The editors decide what is merged.
 
 ## Editors
 
-- Christoph Feest (Helmholtz AI, Helmholtz Munich)
+- Christoph Feest ([Helmholtz AI](https://www.helmholtz.ai/), [Helmholtz Munich](https://www.helmholtz-munich.de/))
 
 ## How changes happen
 
@@ -19,6 +19,12 @@ The editors decide what is merged.
 
 A recipe moves to **reproduced** only when a second, independent team has added an example.
 An error report can add a step to a recipe or move its status back.
+
+## What editors check
+
+- Every contribution says how its output is checked, and what expertise the check needs.
+- The instructions and examples contain no names, internal details or confidential material.
+- The writing follows the [writing rules](contribute.md#writing-rules).
 
 ## Disagreement
 
