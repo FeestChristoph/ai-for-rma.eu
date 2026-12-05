@@ -1,0 +1,34 @@
+---
+title: Quick tools
+description: Instructions to copy into any chat assistant, for small research management tasks. No agent and no setup needed.
+---
+
+# Quick tools
+
+A quick tool is a block of instructions you copy into a chat assistant of your choice, together with a text or a PDF.
+It needs no agent, no setup and no access to your institution's systems.
+The output is short, so you check it by reading it.
+
+Quick tools are a first step, a way to toy around with AI.
+Often one links to the recipe or skill that takes the same task further, with an agent.
+
+## How to use a quick tool
+
+1. Check what you may paste.
+   Your institution decides which [information level](../guide/limits.md#levels) may go into which [tool](../guide/limits.md#tools).
+   Without an approved institutional tool, paste only public material, such as a published paper or a draft for a press release.
+2. Open the tool's page and copy its instructions.
+3. Paste them into the chat, add your text or attach your PDF, and send.
+4. Check the output as the page says.
+
+## List of quick tools
+
+| Tool | Input | Output | Leads to |
+|---|---|---|---|
+| [Plain style](plain-style.md) | A text | The same text in plain style | [Write, review and train](../recipes/05-write-review-teach.md) |
+| [Paper to slide](paper-to-slide.md) | A paper as PDF | One highlight slide | [Highlight slides](../recipes/06-highlight-slides.md) |
+
+## Add a quick tool
+
+You use a prompt that works for a small task, and its output is easy to check.
+[Propose a quick tool](../about/contribute.md#propose-a-quick-tool).

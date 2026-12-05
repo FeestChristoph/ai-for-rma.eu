@@ -1,6 +1,6 @@
 # ai-for-rma.eu
 
-Source for the AI for RMA website: recipes and skill briefs for giving research management and administration tasks to agents.
+Source for the AI for RMA website: quick tools, recipes and skill briefs for giving research management and administration tasks to agents.
 Audience: pre-award and grants office, post-award and finance, strategy and reporting, ethics, data protection and legal.
 MkDocs Material, deployed to GitHub Pages from `main` (`.github/workflows/docs.yaml`).
 Adapted from aiforscientists.eu (github.com/slolab/aiforscientists.eu), which copies the theme of aiforscience.eu.
@@ -58,6 +58,14 @@ Body, in this order: `<!-- RECIPE_TITLE -->`, `## Summary`, `## Steps`, `## How 
 
 Recipes and skill briefs taken off the site live in `drafts/recipes/` and `drafts/skills/`, outside the build.
 Their old addresses redirect to the same recipe on aiforscientists.eu (`redirects` in `mkdocs.yml`).
+
+## Quick tools (docs/tools/<slug>.md)
+
+A quick tool is a block of instructions to copy into any chat assistant, with a text or PDF as input and a short output.
+No agent, no setup, no access to systems.
+Plain Markdown pages, no hook: add each new tool to `docs/tools/index.md` and the nav.
+
+Body, in this order: `# <title>`, one-sentence purpose, **Input** and **Output** bullets, `## Instructions to copy` (one `text` code block), `## How to check the output`, `## What you may paste` (link to the information levels), `## Known problems`, `## When you want more` (link to the matching recipe or skill brief).
 
 ## Skill briefs (docs/skills/<name>.md)
 

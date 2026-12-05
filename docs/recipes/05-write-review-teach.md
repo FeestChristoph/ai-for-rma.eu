@@ -33,6 +33,8 @@ Agents do the work around the argument well: formatting, consistency and checks 
 The author writes the arguments and makes the judgments.
 New colleagues do tasks they have not yet mastered by hand first.
 
+To start without an agent, try the quick tool [Plain style](../tools/plain-style.md).
+
 ## Steps
 
 1. Check a proposal or report against the call's or funder's formal requirements before submission.
@@ -70,6 +72,7 @@ Only a person can check an argument.
 
 ## Change history
 
+- 2026-12-05: Linked the quick tool Plain style.
 - 2026-12-05: Adapted for research managers and administrators: proposals and reports instead of manuscripts, training new colleagues instead of teaching students.
   Added milestones, deliverables and timelines in consortium proposals.
   Examples from aiforscientists.eu are marked as coming from a research group.
