@@ -16,7 +16,7 @@ body:
     id: name
     attributes:
       label: Skill name
-      placeholder: "e.g. travel-reimbursement"
+      placeholder: "e.g. text-library"
     validations:
       required: true
   - type: input

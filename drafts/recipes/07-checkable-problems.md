@@ -4,7 +4,7 @@ nav_title: "Make problems checkable"
 recipe_icon: target
 try: "Before any automated search, fix a metric, a baseline and at least three datasets."
 recipe_id: R-07
-status: tried
+status: draft
 stage: Implement with agents
 verifiability: Machine-checkable
 autonomy: Works alone against a fixed benchmark
@@ -66,6 +66,7 @@ A result that improves only one dataset does not count.
 
 ## Change history
 
+- 2026-12-05: Taken off ai-for-rma.eu; kept in drafts/ for later adaptation.
 - 2026-10-30: Renumbered to follow point 7 of the submitted Comment (formerly "Let agents search for methods").
 - 2026-10-28: Updated to match the presubmission draft of the Comment.
 - 2026-09-25: Updated to match the first full draft of the Comment.

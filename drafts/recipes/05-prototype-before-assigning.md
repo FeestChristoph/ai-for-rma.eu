@@ -4,7 +4,7 @@ nav_title: "Prototype before assigning"
 recipe_icon: lightbulb-on-outline
 try: "Ask an agent to grill the project plan and build a minimal prototype on data you already have."
 recipe_id: R-05
-status: tried
+status: draft
 stage: Think with agents
 verifiability: Expert-checkable
 autonomy: Drafts; a person decides
@@ -65,6 +65,7 @@ Code quality does not matter at this stage.
 
 ## Change history
 
+- 2026-12-05: Taken off ai-for-rma.eu; kept in drafts/ for later adaptation.
 - 2026-10-30: Renumbered to follow point 5 of the submitted Comment (formerly "Test projects before assigning them").
 - 2026-10-28: Updated to match the presubmission draft of the Comment.
 - 2026-09-25: Updated to match the first full draft of the Comment.

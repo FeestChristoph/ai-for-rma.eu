@@ -34,6 +34,24 @@ theme:
 plugins:
   - search
   - tags
+  # Old recipe addresses after renumbering (2026-12-05).
+  - redirects:
+      redirect_maps:
+        recipes/01-make-materials-accessible.md: recipes/02-make-materials-accessible.md
+        recipes/02-establish-guardrails.md: recipes/03-establish-guardrails.md
+        recipes/03-learn-from-peers.md: recipes/01-learn-from-peers.md
+        recipes/09-write-review-teach.md: recipes/05-write-review-teach.md
+        # Recipes taken off this site: their aiforscientists.eu versions.
+        recipes/05-prototype-before-assigning.md: https://aiforscientists.eu/recipes/05-prototype-before-assigning/
+        recipes/06-let-checking-cost-decide.md: https://aiforscientists.eu/recipes/06-let-checking-cost-decide/
+        recipes/07-checkable-problems.md: https://aiforscientists.eu/recipes/07-checkable-problems/
+        recipes/08-pin-down-the-method.md: https://aiforscientists.eu/recipes/08-pin-down-the-method/
+        recipes/10-automate-paperwork.md: https://aiforscientists.eu/recipes/10-automate-paperwork/
+        skills/grill-me.md: https://aiforscientists.eu/skills/grill-me/
+        skills/lecture-visualization.md: https://aiforscientists.eu/skills/lecture-visualization/
+        skills/job-babysitter.md: https://aiforscientists.eu/skills/job-babysitter/
+        skills/public-data-qc.md: https://aiforscientists.eu/skills/public-data-qc/
+        skills/travel-reimbursement.md: https://aiforscientists.eu/skills/travel-reimbursement/
 
 # Render each recipe's kicker, title, skills and related practices from its
 # frontmatter, so each is spelled once.
@@ -77,16 +95,12 @@ nav:
       # Recipe labels come from each page's frontmatter `nav_title`
       # (applied by hooks/recipe_pages.py); only ordering lives here.
       - "All recipes": recipes/index.md
-      - recipes/01-make-materials-accessible.md
-      - recipes/02-establish-guardrails.md
-      - recipes/03-learn-from-peers.md
+      - recipes/01-learn-from-peers.md
+      - recipes/02-make-materials-accessible.md
+      - recipes/03-establish-guardrails.md
       - recipes/04-literature-as-data.md
-      - recipes/05-prototype-before-assigning.md
-      - recipes/06-let-checking-cost-decide.md
-      - recipes/07-checkable-problems.md
-      - recipes/08-pin-down-the-method.md
-      - recipes/09-write-review-teach.md
-      - recipes/10-automate-paperwork.md
+      - recipes/05-write-review-teach.md
+      - recipes/06-highlight-slides.md
       - "What went wrong": recipes/failures.md
   - Guide:
       - Delegate by verifiability: guide/verifiability.md

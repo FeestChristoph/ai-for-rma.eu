@@ -4,7 +4,7 @@ nav_title: "Automate paperwork"
 recipe_icon: receipt-text-outline
 try: "Automate your own forms and reports first, then give agents read access to finance, personnel and grant systems where the rules allow."
 recipe_id: R-10
-status: tried
+status: draft
 stage: Implement with agents
 verifiability: Machine-checkable
 autonomy: Fills in forms; a person signs and submits
@@ -70,6 +70,7 @@ A person submits the form.
 
 ## Change history
 
+- 2026-12-05: Taken off ai-for-rma.eu; kept in drafts/ for later adaptation.
 - 2026-10-30: Renumbered to follow point 10 of the submitted Comment (formerly "Fill in admin forms").
 - 2026-10-28: Updated to match the presubmission draft of the Comment.
 - 2026-09-25: Updated to match the first full draft of the Comment.

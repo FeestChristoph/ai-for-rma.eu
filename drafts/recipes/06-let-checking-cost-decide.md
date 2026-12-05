@@ -4,7 +4,7 @@ nav_title: "Let checking cost set freedom"
 recipe_icon: scale-balance
 try: "Start with tasks a machine can check, such as tests that must pass or numbers that must match."
 recipe_id: R-06
-status: tried
+status: draft
 stage: Implement with agents
 verifiability: Machine-checkable
 autonomy: Works alone; cannot change the code
@@ -75,6 +75,7 @@ In the third step a person reviews each change before it is merged.
 
 ## Change history
 
+- 2026-12-05: Taken off ai-for-rma.eu; kept in drafts/ for later adaptation.
 - 2026-10-30: Renumbered to follow point 6 of the submitted Comment (formerly "Run experiments on fixed code").
 - 2026-10-28: Updated to match the presubmission draft of the Comment.
 - 2026-09-25: Updated to match the first full draft of the Comment.

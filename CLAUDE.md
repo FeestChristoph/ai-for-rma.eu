@@ -56,6 +56,9 @@ Body, in this order: `<!-- RECIPE_TITLE -->`, `## Summary`, `## Steps`, `## How 
 
 `reproduced` needs an example from a second, independent group on the page.
 
+Recipes and skill briefs taken off the site live in `drafts/recipes/` and `drafts/skills/`, outside the build.
+Their old addresses redirect to the same recipe on aiforscientists.eu (`redirects` in `mkdocs.yml`).
+
 ## Skill briefs (docs/skills/<name>.md)
 
 A brief describes a skill so that anyone's agent can build a local version.
@@ -69,7 +72,7 @@ title: <name>
 skill: <name>
 status: brief | tried | reproduced
 comments: true
-recipe: <recipe file slug, e.g. 10-automate-paperwork>
+recipe: <recipe file slug, e.g. 02-make-materials-accessible>
 check_level: machine | expert | hard
 does: <one sentence>
 inputs: [<what the user provides>]
