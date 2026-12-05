@@ -52,6 +52,9 @@ plugins:
         skills/job-babysitter.md: https://aiforscientists.eu/skills/job-babysitter/
         skills/public-data-qc.md: https://aiforscientists.eu/skills/public-data-qc/
         skills/travel-reimbursement.md: https://aiforscientists.eu/skills/travel-reimbursement/
+        skills/package-to-skill.md: https://aiforscientists.eu/skills/package-to-skill/
+        skills/slide-library.md: https://aiforscientists.eu/skills/slide-library/
+        skills/lab-meeting-digest.md: skills/team-meeting-digest.md
 
 # Render each recipe's kicker, title, skills and related practices from its
 # frontmatter, so each is spelled once.
