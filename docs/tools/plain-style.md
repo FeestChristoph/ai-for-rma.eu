@@ -5,7 +5,8 @@ description: Rewrite a text in plain style, keeping every fact. A quick tool for
 
 # Plain style
 
-Rewrites a text in short, plain sentences, without filler, and keeps every fact.
+The output of AI often comes with tell-tale signs (think of em dashes) and a peculiar writing style.
+This tool rewrites a text in short, plain sentences, without filler, and keeps every fact.
 The rules are the ones this site is written by.
 
 - **Input:** a text, pasted or attached.

@@ -36,6 +36,7 @@ If you can create files, also return the slide as a single 16:9 slide.
 ```
 
 For an expert audience, replace "a general audience at a research institution" with "experts in the field".
+For a lay audience use "lay audience with curiosity about research and no understanding of technical terms".
 
 ## How to check the output
 
