@@ -1,6 +1,6 @@
 {#-
-  Override of Material's primary nav. Adds a "Delegate by verifiability"
-  card at the top of the left rail.
+  Override of Material's primary nav. Adds "Start here" and "Delegate by verifiability"
+  cards at the top of the left rail.
 -#}
 {% import "partials/nav-item.html" as item with context %}
 {% set class = "md-nav md-nav--primary" %}
@@ -22,7 +22,19 @@
       {% include "partials/source.html" %}
     </div>
   {% endif %}
-  {#- Card at the top of the left rail: the one rule behind every recipe. -#}
+  {#- Cards at the top of the left rail: where to begin, and the one rule
+      behind every recipe. -#}
+  {% if page and page.url.startswith("start-here") %}
+    <div class="afs-nav-card afs-nav-card--current" aria-current="page">
+      <span class="afs-nav-card__title">Start here</span>
+      <span class="afs-nav-card__sub">What to expect, and where to begin</span>
+    </div>
+  {% else %}
+    <a class="afs-nav-card" href="{{ 'start-here/' | url }}">
+      <span class="afs-nav-card__title">Start here →</span>
+      <span class="afs-nav-card__sub">What to expect, and where to begin</span>
+    </a>
+  {% endif %}
   {% if page and page.url.startswith("guide/verifiability") %}
     <div class="afs-nav-card afs-nav-card--current" aria-current="page">
       <span class="afs-nav-card__title">Delegate by verifiability</span>

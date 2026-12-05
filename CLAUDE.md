@@ -65,7 +65,7 @@ A quick tool is a block of instructions to copy into any chat assistant, with a 
 No agent, no setup, no access to systems.
 Plain Markdown pages, no hook: add each new tool to `docs/tools/index.md` and the nav.
 
-Body, in this order: `# <title>`, one-sentence purpose, **Input** and **Output** bullets, `## Instructions to copy` (one `text` code block), `## How to check the output`, `## What you may paste` (link to the information levels), `## Known problems`, `## When you want more` (link to the matching recipe or skill brief).
+Body, in this order: `# <title>`, one-sentence purpose, **Input**, **Output** and **Who can check it** bullets, `## Instructions to copy` (one `text` code block), `## How to check the output`, `## What you may paste` (link to the information levels), `## Known problems`, `## When you want more` (link to the matching recipe or skill brief).
 
 ## Skill briefs (docs/skills/<name>.md)
 

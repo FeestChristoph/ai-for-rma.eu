@@ -11,6 +11,7 @@ The rules are the ones this site is written by.
 
 - **Input:** a text, pasted or attached.
 - **Output:** the same text in plain style, and a list of places where the meaning may have changed.
+- **Who can check it:** the author of the text, or someone who knows its subject well.
 
 ## Instructions to copy
 

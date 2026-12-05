@@ -108,6 +108,7 @@ nav:
       - recipes/04-literature-as-data.md
       - recipes/05-write-review-teach.md
       - recipes/06-highlight-slides.md
+      - recipes/07-map-the-process.md
       - "What went wrong": recipes/failures.md
   - Guide:
       - Delegate by verifiability: guide/verifiability.md
@@ -115,6 +116,7 @@ nav:
       - Skills: skills/index.md
       - Tags: tags.md
   - About:
+      - Start here: start-here.md
       - The idea: about/concept.md
       - How recipes work: about/how-it-works.md
       - Contribute: about/contribute.md
