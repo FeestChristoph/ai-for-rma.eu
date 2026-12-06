@@ -36,3 +36,6 @@ How disagreement is expressed is covered by the [code of conduct](code-of-conduc
 Editors from other institutions are welcome, in particular from grants offices, finance, research strategy, and ethics and legal teams.
 Make a contribution first, then say in [Discussions](https://github.com/FeestChristoph/ai-for-rma.eu/discussions) that you want to edit.
 State which recipes you can cover and how much time you have.
+
+Editors need a GitHub account and a browser, nothing more.
+[Editing in the browser](editing.md) shows how to review, merge and fix pages.
