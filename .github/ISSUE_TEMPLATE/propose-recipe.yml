@@ -36,3 +36,14 @@ body:
       description: Field, kind of group, tools and models used. How long you have used the recipe.
     validations:
       required: true
+  - type: dropdown
+    id: naming
+    attributes:
+      label: May we name you?
+      description: Examples are published without names unless you ask to be named.
+      options:
+        - No, publish without my name
+        - Yes, name me
+        - Yes, name me and my institution
+    validations:
+      required: true

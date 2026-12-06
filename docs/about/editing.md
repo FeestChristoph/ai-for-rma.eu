@@ -41,7 +41,30 @@ That record is what makes the review open.
    A declined proposal gets one or two sentences on why.
 
 Most issues end in a pull request that changes the site.
-You can write it yourself, or ask the contributor or another editor to.
+
+## Turn a proposal into a page
+
+New recipes, quick tools and skill briefs are drafted by an agent, such as Claude, and reviewed by an editor.
+The file [CLAUDE.md](https://github.com/FeestChristoph/ai-for-rma.eu/blob/main/CLAUDE.md) in the repository tells the agent the format, the order of sections and the writing rules.
+Pages written by hand drift from that format.
+
+**If you have an agent with access to the repository**, give it this instruction:
+
+```text
+Read CLAUDE.md in this repository.
+Turn issue #<number> into a new <recipe | quick tool | skill brief>,
+following the format in CLAUDE.md. Set the status to draft.
+Add it to the navigation, run the strict build, and open a pull request
+that links the issue.
+```
+
+Then review the pull request like any other.
+Check every fact against the issue: the agent may smooth over what the contributor wrote.
+
+**If you do not have an agent, or are unsure**, add the label **needs-page** to the issue and write a comment that it is ready.
+An editor with an agent drafts the page and opens the pull request.
+At the moment, that is Christoph Feest.
+You review it.
 
 ## Review a pull request
 
@@ -68,6 +91,8 @@ Changes by one editor are approved by another.
 The site updates within a few minutes.
 
 ## Fix something small yourself
+
+Small fixes, such as a typo, a broken link or a clearer sentence, you can make by hand.
 
 1. On any page of the site, click the pencil icon at the top right.
    GitHub opens the page's text.
