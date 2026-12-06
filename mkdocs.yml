@@ -10,6 +10,7 @@ edit_uri: edit/main/docs/
 # Skill pages are reached from the Skills overview, not the nav.
 not_in_nav: |
   /index.md
+  /about/editing.md
   /skills/*-*.md
 
 watch:

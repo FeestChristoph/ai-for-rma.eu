@@ -44,3 +44,14 @@ body:
       description: Which assistant and model you used, and how often you have used the tool.
     validations:
       required: true
+  - type: dropdown
+    id: naming
+    attributes:
+      label: May we name you?
+      description: Examples are published without names unless you ask to be named.
+      options:
+        - No, publish without my name
+        - Yes, name me
+        - Yes, name me and my institution
+    validations:
+      required: true
