@@ -2,8 +2,8 @@
 
 /* Preview banner (Material announce bar). */
 .md-banner {
-  background: #fdf1e3;
-  color: #6b3d05;
+  background: var(--afs-practice-bg);
+  color: var(--afs-accent-dark);
 }
 
 .afs-preview-banner {
@@ -175,7 +175,7 @@
 
 /* The preview banner's link sits on a light background. */
 .afs-preview-banner a {
-  color: #6b3d05;
+  color: var(--afs-accent-dark);
   text-decoration: underline;
 }
 
@@ -301,12 +301,12 @@
 .afs-fig .afs-fig__tick { fill: var(--afs-muted); font-size: 11px; }
 .afs-fig .afs-fig__group { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
 .afs-fig .afs-fig__group--doing { fill: #2a62a8; }
-.afs-fig .afs-fig__group--running { fill: #8f3a1b; }
+.afs-fig .afs-fig__group--running { fill: #642b78; }
 .afs-fig__grid { stroke: var(--afs-line); stroke-width: 1; }
 .afs-fig__bar--doing, .afs-fig__dot--doing { fill: #2a62a8; }
 .afs-fig__bar--doing-light { fill: #c6d6ee; }
-.afs-fig__bar--running, .afs-fig__dot--running { fill: #b0532a; }
-.afs-fig__bar--running-light { fill: #f1d4c3; }
+.afs-fig__bar--running, .afs-fig__dot--running { fill: #8b3fa3; }
+.afs-fig__bar--running-light { fill: #e5d4eb; }
 .afs-fig__gap { fill: #ffffff; }
 .afs-fig__hit { fill: transparent; }
 .afs-fig__row:hover .afs-fig__hit { fill: var(--afs-soft); }
@@ -346,7 +346,7 @@
 .afs-hero-index__stage {
   display: block;
   margin: 0.9rem 0 0.15rem;
-  color: #f2a27f;
+  color: var(--afs-on-dark-accent-2);
   font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.1em;

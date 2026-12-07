@@ -4,41 +4,41 @@
  * Design ported from the BioCypher documentation "usability" landing:
  * scientific infrastructure, not SaaS. Light documentation shell, dark hero,
  * visible citation, sparse cards, obvious links. Copied from aiforscience.eu,
- * with the sibling's petrol/teal replaced by terracotta.
+ * with the sibling's petrol/teal replaced by plum.
  */
 
 :root {
   color-scheme: light;
-  --afs-ink: #22150f;
-  --afs-muted: #75635a;
-  --afs-line: #eadfd8;
-  --afs-soft: #faf5f2;
-  --afs-soft-2: #f4ebe5;
-  --afs-accent: #c8552b;
-  --afs-accent-dark: #8f3a1b;
+  --afs-ink: #1d1222;
+  --afs-muted: #6c5f72;
+  --afs-line: #e7dfea;
+  --afs-soft: #f8f4f9;
+  --afs-soft-2: #f0e8f2;
+  --afs-accent: #8b3fa3;
+  --afs-accent-dark: #642b78;
   /* Practice atoms: orange accent bar on a light orange-tinted box. */
-  --afs-practice-accent: #e08127;
-  --afs-practice-bg: #fdf1e3;
-  --afs-practice-line: #f2dcc0;
-  --afs-dark: #1d110b;
-  --afs-dark-2: #2a1a12;
+  --afs-practice-accent: #b0468f;
+  --afs-practice-bg: #f8ebf3;
+  --afs-practice-line: #ecd0e2;
+  --afs-dark: #160d1b;
+  --afs-dark-2: #221429;
   /* Dark gradient reused across all dark sections. Horizontal (90deg) so
      colour depends only on x — a divider at any height stays aligned with
      the section body beneath it. */
-  --afs-dark-mid: #2e1a10;
-  --afs-dark-end: #4a2716;
+  --afs-dark-mid: #26152f;
+  --afs-dark-end: #432455;
   --afs-dark-gradient: linear-gradient(90deg, var(--afs-dark), var(--afs-dark-mid) 62%, var(--afs-dark-end));
   /* Accent shades used on the dark bands. */
-  --afs-on-dark-accent: #ffb48f;
-  --afs-on-dark-accent-2: #f0a47e;
-  --afs-on-dark-soft: #ffd9c4;
-  --afs-on-dark-muted: #cbb2a4;
+  --afs-on-dark-accent: #e3b5f2;
+  --afs-on-dark-accent-2: #d29ae6;
+  --afs-on-dark-soft: #f1dcf8;
+  --afs-on-dark-muted: #bfaec6;
   /* Light tints of the accent, lightest first. */
-  --afs-tint-0: #fcf9f6;
-  --afs-tint-1: #f7ece5;
-  --afs-tint-2: #eedcd1;
-  --afs-tint-3: #e2c6b6;
-  --afs-ink-2: #4a3a32;
+  --afs-tint-0: #fbf8fc;
+  --afs-tint-1: #f2e9f5;
+  --afs-tint-2: #e5d4eb;
+  --afs-tint-3: #d2b8dc;
+  --afs-ink-2: #4a3a52;
   --afs-card: #ffffff;
   --afs-shadow: 0 1rem 2.4rem color-mix(in srgb, var(--afs-ink) 10%, transparent);
   --md-primary-fg-color: #ffffff;
@@ -46,9 +46,9 @@
   --md-accent-fg-color: var(--afs-accent);
   --md-typeset-a-color: var(--afs-accent-dark);
   /* Logo: rust and terracotta star, with the sibling's teal as the spark. */
-  --afs-logo-back: #8f3a1b;
-  --afs-logo-front: #c8552b;
-  --afs-logo-spark: #1892ab;
+  --afs-logo-back: #642b78;
+  --afs-logo-front: #8b3fa3;
+  --afs-logo-spark: #2bb3a3;
 }
 
 body {
