@@ -25,19 +25,19 @@ HTML = f"""<!doctype html>
     padding: 72px 84px; display: flex; flex-direction: column;
     justify-content: space-between;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    color: #fbf4ef;
+    color: #f8f4f9;
     background:
-      radial-gradient(circle at 82% 14%, rgba(200, 85, 43, 0.32), transparent 420px),
-      radial-gradient(circle at 9% 20%, rgba(238, 220, 209, 0.10), transparent 380px),
-      linear-gradient(140deg, #1a0f0a, #2a1810 62%, #3d2216);
+      radial-gradient(circle at 82% 14%, rgba(139, 63, 163, 0.34), transparent 420px),
+      radial-gradient(circle at 9% 20%, rgba(229, 212, 235, 0.10), transparent 380px),
+      linear-gradient(140deg, #160d1b, #26152f 62%, #432455);
   }}
   .brand {{ display: flex; align-items: center; gap: 22px;
     font-size: 40px; font-weight: 800; letter-spacing: -0.02em; }}
   .brand svg {{ width: 84px; height: 84px; }}
   h1 {{ margin: 0; font-size: 82px; line-height: 1.04; font-weight: 800;
     letter-spacing: -0.035em; }}
-  p {{ margin: 0; font-size: 30px; color: #e2cbbd; }}
-  .url {{ color: #f2a27f; font-weight: 700; }}
+  p {{ margin: 0; font-size: 30px; color: #dccbe3; }}
+  .url {{ color: #d29ae6; font-weight: 700; }}
 </style></head><body>
   <div class="brand">{LOGO}<span>AI for RMA</span></div>
   <h1>Using AI and agents in<br>research management.</h1>
