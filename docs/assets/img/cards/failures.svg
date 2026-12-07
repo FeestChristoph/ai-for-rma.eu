@@ -1,22 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="100%" height="100%">
-  <!-- What went wrong: the run drifts away from the plan; the drift is ringed and caught. -->
-  <g fill="none" stroke-linecap="round">
-    <path d="M56 120 L104 104 L152 92 L200 80 L264 64" stroke="#a7a3a0" stroke-width="1.4" stroke-dasharray="5 5"/>
-    <path d="M56 120 L104 104 L152 96 L188 112 L216 132" stroke="#642b78" stroke-width="1.6"/>
-    <path d="M188 112 C210 96 230 74 264 64" stroke="#0b5c50" stroke-width="1.4"/>
-  </g>
-  <g stroke="#ffffff" stroke-width="2">
-    <circle cx="56" cy="120" r="6" fill="#1d1222"/>
-    <circle cx="104" cy="104" r="6" fill="#1d1222"/>
-    <circle cx="152" cy="96" r="6" fill="#1d1222"/>
-    <circle cx="216" cy="132" r="6" fill="#642b78"/>
-    <circle cx="264" cy="64" r="8" fill="#0b5c50"/>
-  </g>
-  <circle cx="188" cy="112" r="14" fill="#ffffff" stroke="#b3261e" stroke-width="2.4"/>
-  <g fill="#b3261e" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700" text-anchor="middle"><text x="188" y="117">!</text></g>
-  <path d="M260 64 l3 3 l6 -7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <g font-family="ui-monospace, SFMono-Regular, monospace" font-size="9" fill="#bfaec6">
-    <text x="236" y="52">plan</text>
-    <text x="222" y="150">run</text>
-  </g>
+  <!-- What went wrong: one task out of line in the grid, ringed and caught. -->
+  <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 z" fill="#d29ae6"/></marker></defs><rect x="60" y="40" width="28" height="28" rx="6" fill="#e5d4eb"/><rect x="96" y="40" width="28" height="28" rx="6" fill="#d2b8dc"/><rect x="132" y="40" width="28" height="28" rx="6" fill="#8b3fa3" fill-opacity="0.6"/><rect x="168" y="40" width="28" height="28" rx="6" fill="#e5d4eb"/><rect x="204" y="40" width="28" height="28" rx="6" fill="#d2b8dc"/><rect x="240" y="40" width="28" height="28" rx="6" fill="#8b3fa3" fill-opacity="0.6"/><rect x="60" y="76" width="28" height="28" rx="6" fill="#d2b8dc"/><rect x="96" y="76" width="28" height="28" rx="6" fill="#8b3fa3" fill-opacity="0.6"/><rect x="132" y="76" width="28" height="28" rx="6" fill="#e5d4eb"/><rect x="204" y="76" width="28" height="28" rx="6" fill="#8b3fa3" fill-opacity="0.6"/><rect x="240" y="76" width="28" height="28" rx="6" fill="#e5d4eb"/><rect x="60" y="112" width="28" height="28" rx="6" fill="#8b3fa3" fill-opacity="0.6"/><rect x="96" y="112" width="28" height="28" rx="6" fill="#e5d4eb"/><rect x="132" y="112" width="28" height="28" rx="6" fill="#d2b8dc"/><rect x="168" y="112" width="28" height="28" rx="6" fill="#8b3fa3" fill-opacity="0.6"/><rect x="204" y="112" width="28" height="28" rx="6" fill="#e5d4eb"/><rect x="240" y="112" width="28" height="28" rx="6" fill="#642b78"/><rect x="168" y="76" width="28" height="28" rx="6" fill="none" stroke="#d29ae6" stroke-width="1.2" stroke-dasharray="3 3"/><g transform="rotate(18 222 98)"><rect x="208" y="84" width="28" height="28" rx="6" fill="#b0468f" stroke="#fff" stroke-width="1.4"/></g><circle cx="222" cy="98" r="22" fill="none" stroke="#ff6b5e" stroke-width="2.4"/><circle cx="240" cy="80" r="8" fill="#fff" stroke="#ff6b5e" stroke-width="2"/><text x="240" y="84" font-size="10" fill="#ff6b5e" font-family="ui-monospace, SFMono-Regular, monospace" font-weight="700" text-anchor="middle">!</text>
 </svg>

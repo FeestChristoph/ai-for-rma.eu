@@ -18,10 +18,10 @@ hide:
   <div class="afs-feature-grid">
     <article class="afs-feature-card">
       <div class="afs-feature-card__media">
-        <img class="afs-feature-card__graphic" src="assets/img/cards/recipes.svg" alt="" loading="lazy">
+        <img class="afs-feature-card__graphic" src="assets/img/cards/tools.svg" alt="" loading="lazy">
       </div>
-      <a class="afs-card-title" href="recipes/">Recipes →</a>
-      <p>One task per recipe: the steps, how to check the output, and known problems.</p>
+      <a class="afs-card-title" href="tools/">Quick tools →</a>
+      <p>Instructions to copy into any chat assistant. Paste a text, get a short result you can check.</p>
     </article>
     <article class="afs-feature-card">
       <div class="afs-feature-card__media">
@@ -29,6 +29,13 @@ hide:
       </div>
       <a class="afs-card-title" href="skills/">Skill briefs →</a>
       <p>Copy a brief, give it to your agent, answer its questions about your institution, and get your own version of the skill.</p>
+    </article>
+    <article class="afs-feature-card">
+      <div class="afs-feature-card__media">
+        <img class="afs-feature-card__graphic" src="assets/img/cards/recipes.svg" alt="" loading="lazy">
+      </div>
+      <a class="afs-card-title" href="recipes/">Recipes →</a>
+      <p>One task per recipe: the steps, how to check the output, and known problems.</p>
     </article>
     <article class="afs-feature-card">
       <div class="afs-feature-card__media">
