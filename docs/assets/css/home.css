@@ -48,6 +48,7 @@
   /* Logo: rust and terracotta star, with the sibling's teal as the spark. */
   --afs-logo-back: #642b78;
   --afs-logo-front: #8b3fa3;
+  --afs-logo-mid: #b0468f;
   --afs-logo-spark: #2bb3a3;
 }
 
@@ -961,7 +962,7 @@ body {
 
 @media screen and (min-width: 64em) {
   .afs-feature-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 

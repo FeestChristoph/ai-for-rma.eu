@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 5 52 52" role="img" aria-label="AI for RMA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="AI for RMA">
   <title>AI for RMA</title>
-  <g transform="translate(40 40) scale(1 0.66) rotate(15) translate(-40 -40)">
-    <path d="M52 28 L45.5 40 L52 52 L40 45.5 L28 52 L34.5 40 L28 28 L40 34.5 Z" fill="#642b78"/>
-    <path d="M40 16 L44.6 35.4 L64 40 L44.6 44.6 L40 64 L35.4 44.6 L16 40 L35.4 35.4 Z" fill="#8b3fa3"/>
-  </g>
-  <path d="M46.212 6.900 L48.114 12.798 L54.012 14.700 L48.114 16.602 L46.212 22.500 L44.310 16.602 L38.412 14.700 L44.310 12.798 Z" fill="#2bb3a3"/>
+  <rect x="5" y="5" width="17" height="17" rx="4" fill="#642b78"/><rect x="26" y="5" width="17" height="17" rx="4" fill="#8b3fa3"/><rect x="5" y="26" width="17" height="17" rx="4" fill="#b0468f"/>
+  <path d="M34.5 23.0 Q36.8 32.2 46.0 34.5 Q36.8 36.8 34.5 46.0 Q32.2 36.8 23.0 34.5 Q32.2 32.2 34.5 23.0 Z" fill="#2bb3a3"/>
 </svg>
