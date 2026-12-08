@@ -99,6 +99,8 @@ nav:
       - "All quick tools": tools/index.md
       - tools/plain-style.md
       - tools/paper-to-slide.md
+      - tools/wall-summary.md
+      - tools/workshop-report.md
   - Recipes:
       # Recipe labels come from each page's frontmatter `nav_title`
       # (applied by hooks/recipe_pages.py); only ordering lives here.
