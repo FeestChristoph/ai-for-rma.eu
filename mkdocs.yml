@@ -110,6 +110,7 @@ nav:
       - recipes/05-write-review-teach.md
       - recipes/06-highlight-slides.md
       - recipes/07-map-the-process.md
+      - recipes/08-horizon-partner-search.md
       - "What went wrong": recipes/failures.md
   - Guide:
       - Delegate by verifiability: guide/verifiability.md
