@@ -165,6 +165,15 @@ body {
   color: #fff;
 }
 
+/* Phones: three pills plus the menu and search icons must fit one line. */
+@media screen and (max-width: 30em) {
+  .afs-header-practices {
+    margin-right: 0.25rem;
+    padding: 0.36rem 0.5rem;
+    font-size: 0.72rem;
+  }
+}
+
 /* Desktop header layout: logo left, search centred, community links right. */
 @media screen and (min-width: 60em) {
   .afs-header-nav {
