@@ -61,7 +61,7 @@ Their old addresses redirect to the same recipe on aiforscientists.eu (`redirect
 
 ## Quick tools (docs/tools/<slug>.md)
 
-A quick tool is a block of instructions to copy into any chat assistant, with a text or PDF as input and a short output.
+A quick tool is a block of instructions to copy into any chat assistant, with a text, PDF or photos as input and a short output.
 No agent, no setup, no access to systems.
 Plain Markdown pages, no hook: add each new tool to `docs/tools/index.md` and the nav.
 
