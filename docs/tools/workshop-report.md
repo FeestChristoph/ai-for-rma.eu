@@ -28,9 +28,8 @@ Write one report for the participants and for the people who decide on
 the next steps.
 
 Structure:
-1. Themes: the three to seven themes that come up in more than one
-   group summary. For each theme, one or two sentences and the groups
-   it comes from.
+1. Themes: the themes that come up in more than one group summary.
+   For each theme, one or two sentences and the groups it comes from.
 2. One line per group: the group's name as written in its summary, and
    its main point.
 3. Action items: a table with the columns
