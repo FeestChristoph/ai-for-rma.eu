@@ -4,7 +4,8 @@ Each recipe's title, skills and links to aiforscience.eu practices live only in
 the recipe page's frontmatter. This hook renders them into the page body:
 
 - `<!-- RECIPE_TITLE -->` becomes a "Recipe N" kicker with the recipe's icon,
-  the title as H1, and the `try:` line as "Try this first".
+  the title as H1, the `try:` line as "Try this first", and the `origin:`
+  credit for the contributor's own tool the recipe comes from.
 - `<!-- RECIPE_GRID -->` (on the recipes overview) becomes one card per recipe,
   grouped by `stage`, each with icon, title and `try:` line.
 - `<!-- RECIPE_SKILLS -->` becomes the `## Skills` list from `skills:`.
@@ -119,6 +120,12 @@ def on_page_markdown(markdown, page, config, files):
     if meta.get("try"):
         title += (
             f'\n\n<p class="afs-try"><strong>Try this first.</strong> {meta["try"]}</p>'
+        )
+    origin = meta.get("origin")
+    if origin:
+        title += (
+            f'\n\n<p class="afs-origin">Contributed by <strong>{origin["who"]}</strong>, '
+            f'based on the tool <a href="{origin["url"]}">{origin["what"]}</a>.</p>'
         )
     markdown = markdown.replace(TITLE, title)
     markdown = markdown.replace(SKILLS, _render_skills(meta.get("skills") or []))

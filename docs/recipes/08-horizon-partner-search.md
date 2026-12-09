@@ -23,6 +23,10 @@ practices:
   - title: Decide where research data may be sent
     slug: 11-decide-where-research-data-may-go
     note: idea notes and draft proposals go only into a tool the institution has approved.
+origin:
+  who: Mads Lykke Berggreen
+  what: Horizon Europe Consortium Finder
+  url: https://github.com/madsberggreen/Horizon-Europe-Consortium-Finder
 tags: [Implement with agents, Expert-checkable]
 comments: true
 ---
@@ -72,7 +76,7 @@ An expert checks and approves every output before it is used: the topics, the br
   It has run the process for about 50 researchers.
   Researchers and advisors found the matched topics, briefings and partner candidates relevant, and researchers have sent letters drafted by the tool to coordinators.
   It is too early to say how many proposals came of it.
-  Contributed by Mads Lykke Berggreen.
+  Contributed by Mads Lykke Berggreen ([Horizon Europe Consortium Finder](https://github.com/madsberggreen/Horizon-Europe-Consortium-Finder)).
 
 ## Known problems
 
@@ -93,5 +97,5 @@ An expert checks and approves every output before it is used: the topics, the br
 
 ## Change history
 
-- 2026-12-09: Every output is checked by an expert; policy briefing problem reworded, after review by the contributor.
+- 2026-12-09: Every output is checked by an expert; policy briefing problem reworded, after review by the contributor. Credit and link to the original tool at the top of the page.
 - 2026-12-08: New recipe, contributed by Mads Lykke Berggreen from a research support office's own practice ([#13](https://github.com/FeestChristoph/ai-for-rma.eu/issues/13)).
