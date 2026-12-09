@@ -13,6 +13,8 @@ version.
 - `<!-- SKILL_TABLE -->` on docs/skills/index.md becomes the list of skills.
 - Each brief is also written to site/skills/<name>/brief.md, so an agent can
   fetch it by URL.
+- `origin:` credits the contributor's own tool that a brief was written from.
+  It is shown at the top of the page and in the brief.
 """
 
 import re
@@ -58,15 +60,27 @@ def _numbered(items):
     return "\n".join(f"{i}. {item}" for i, item in enumerate(items, 1))
 
 
+def _origin_text(origin):
+    """One line of credit for the contributor's original tool."""
+    return f"[{origin['what']}]({origin['url']}) by {origin['who']}."
+
+
 def _brief(meta, recipe_title):
     """The text a reader copies and gives to a skill-creation tool."""
     name = meta["skill"]
+    origin = meta.get("origin")
+    origin_line = (
+        [f"Based on: {origin['what']} by {origin['who']} ({origin['url']})"]
+        if origin
+        else []
+    )
     return "\n".join(
         [
             f"# Skill brief: {name}",
             "",
             f"Source: {SITE}/skills/{name}/",
             f"Recipe: {recipe_title} ({SITE}/recipes/{meta['recipe']}/)",
+            *origin_line,
             "",
             "Build a skill for my own setting from this brief.",
             "If you have a skill-creation skill or tool, use it.",
@@ -114,6 +128,11 @@ def _brief(meta, recipe_title):
 def _render_page(meta, docs_dir):
     recipe_title = _recipe_title(docs_dir, meta["recipe"])
     status = meta.get("status", "brief")
+    origin = meta.get("origin")
+    origin_bullet = []
+    if origin:
+        note = f" {origin['note']}" if origin.get("note") else ""
+        origin_bullet = [f"- **Original:** {_origin_text(origin)}{note}"]
     lines = [
         f"# `{meta['skill']}`",
         "",
@@ -122,6 +141,7 @@ def _render_page(meta, docs_dir):
         f"- **Recipe:** [{recipe_title}](../recipes/{meta['recipe']}.md)",
         f"- **Output check:** {_check_badge(meta['check_level'])} {meta['check']}",
         f'- **Status:** <span class="afs-badge afs-badge--{status}">{status}</span>',
+        *origin_bullet,
         "",
         "## Make your own version",
         "",
@@ -158,7 +178,11 @@ def _render_page(meta, docs_dir):
         lines.append("")
         lines += [f"- [{v['who']}]({v['url']}): {v['note']}" for v in examples]
     else:
-        lines.append("No local version is published yet.")
+        lines.append(
+            "No other local version is published yet."
+            if origin
+            else "No local version is published yet."
+        )
         lines.append(
             "If you built one, [share it](../about/contribute.md#contribute-a-skill) "
             "as an example for others."

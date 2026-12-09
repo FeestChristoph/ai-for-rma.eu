@@ -46,6 +46,10 @@ practices:
   - title: <aiforscience.eu practice nav title>
     slug: <practice file slug on aiforscience.eu>
     note: <how this recipe follows it>
+origin:              # optional: the contributor's own tool, if they asked to be named
+  who: <name, as the contributor wants it>
+  what: <name of their tool>
+  url: <public link>
 tags: [<stage>, <verifiability>]
 comments: true
 ---
@@ -53,6 +57,9 @@ comments: true
 
 Body, in this order: `<!-- RECIPE_TITLE -->`, `## Summary`, `## Steps`, `## How to check the output`, `## Examples`, `## Known problems`, `<!-- RECIPE_SKILLS -->`, `<!-- RECIPE_PRACTICES -->`, `## Change history` (dated bullets, newest first).
 `hooks/recipe_pages.py` fills the placeholders from the frontmatter.
+
+When a recipe or brief comes from a contributor's own tool and they asked to be named, set `origin` on both pages.
+The hooks credit and link it at the top of the recipe, as the fourth bullet of the skill page, and in the brief.
 
 `reproduced` needs an example from a second, independent group on the page.
 
@@ -90,7 +97,12 @@ local: [<questions only a local user can answer: forms, systems, paths, rules, r
 never: [<rules every local version keeps>]
 check: <the check that runs every time>
 test: <one test case with a known result>
-versions:            # optional: local versions shared by their authors
+origin:              # optional: the contributor's tool this brief was written from
+  who: <name, as the contributor wants it>
+  what: <name of their tool>
+  url: <public link>
+  note: <what it covers, its licence>
+versions:            # optional: other local versions shared by their authors
   - who: <institute or group>
     url: <public link>
     note: <what it covers>

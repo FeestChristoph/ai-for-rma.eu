@@ -209,6 +209,10 @@
   background: var(--afs-soft);
 }
 
+.md-typeset .afs-origin {
+  margin-top: 0.8rem;
+}
+
 .md-typeset .afs-stage-head {
   margin-top: 1.6em;
 }

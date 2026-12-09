@@ -37,10 +37,11 @@ never:
 - Never overwrite earlier outputs; date every file.
 check: A script checks that each topic is in the fetched data with the right deadline, and that every link resolves, before the report is written. A person then checks the top three topics and the three letters against their pages on the Funding & Tenders Portal and CORDIS.
 test: Run it on a researcher at your institution who has taken part in a Horizon Europe project. Expect topics in the same cluster among the top matches, and partners from that project among the CORDIS candidates.
-versions:
-  - who: Mads Lykke Berggreen
-    url: https://github.com/madsberggreen/Horizon-Europe-Consortium-Finder
-    note: a plugin for a desktop agent, with a self-test, and call and CORDIS data bundled and refreshed weekly. The code is under the MIT licence; the bundled EU data is not.
+origin:
+  who: Mads Lykke Berggreen
+  what: Horizon Europe Consortium Finder
+  url: https://github.com/madsberggreen/Horizon-Europe-Consortium-Finder
+  note: A plugin for a desktop agent, with a self-test, and call and CORDIS data bundled and refreshed weekly. The code is under the MIT licence; the bundled EU data is not.
 ---
 
 <!-- SKILL_PAGE -->
