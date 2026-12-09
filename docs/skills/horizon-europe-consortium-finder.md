@@ -41,7 +41,7 @@ origin:
   who: Mads Lykke Berggreen
   what: Horizon Europe Consortium Finder
   url: https://github.com/madsberggreen/Horizon-Europe-Consortium-Finder
-  note: A plugin for a desktop agent, with a self-test, and call and CORDIS data bundled and refreshed weekly. The code is under the MIT licence; the bundled EU data is not.
+  note: A plugin for a desktop agent, with a self-test, and call and CORDIS data bundled and refreshed weekly.
 ---
 
 <!-- SKILL_PAGE -->

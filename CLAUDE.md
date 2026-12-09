@@ -101,7 +101,7 @@ origin:              # optional: the contributor's tool this brief was written f
   who: <name, as the contributor wants it>
   what: <name of their tool>
   url: <public link>
-  note: <what it covers, its licence>
+  note: <what it covers>
 versions:            # optional: other local versions shared by their authors
   - who: <institute or group>
     url: <public link>
