@@ -40,7 +40,7 @@ test: Run it on a researcher at your institution who has taken part in a Horizon
 versions:
   - who: Mads Lykke Berggreen
     url: https://github.com/madsberggreen/Horizon-Europe-Consortium-Finder
-    note: a plugin for a desktop agent, with a self-test, and call and CORDIS data bundled and refreshed weekly.
+    note: a plugin for a desktop agent, with a self-test, and call and CORDIS data bundled and refreshed weekly. The code is under the MIT licence; the bundled EU data is not.
 ---
 
 <!-- SKILL_PAGE -->

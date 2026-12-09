@@ -63,6 +63,8 @@ Then an advisor checks the top three topics against their pages on the Funding &
 The researcher reads the three letters before sending them.
 This takes about 30 minutes per researcher.
 
+An expert checks and approves every output before it is used: the topics, the briefing, the partner list and the letters.
+
 ## Examples
 
 - A research support office supports researchers in all fields with Horizon Europe proposals.
@@ -82,7 +84,8 @@ This takes about 30 minutes per researcher.
   Deadlines are checked on the portal before anything is sent.
 - The skill also writes a policy briefing: EU documents, expert networks such as COST Actions, related projects and events.
   The script checks only that its links work, not that the entries are relevant or described correctly.
-  The advisor reads it with the researcher, but there is no systematic check of its content.
+  A language model writes it, so its content can differ between runs and can be wrong.
+  The advisor reads it with the researcher before anyone acts on it.
 
 <!-- RECIPE_SKILLS -->
 
@@ -90,4 +93,5 @@ This takes about 30 minutes per researcher.
 
 ## Change history
 
+- 2026-12-09: Every output is checked by an expert; policy briefing problem reworded, after review by the contributor.
 - 2026-12-08: New recipe, contributed by Mads Lykke Berggreen from a research support office's own practice ([#13](https://github.com/FeestChristoph/ai-for-rma.eu/issues/13)).
