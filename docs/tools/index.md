@@ -32,6 +32,7 @@ Often one links to the recipe or skill that takes the same task further, with an
 | [Plain style](plain-style.md) | A text | The same text in plain style | [Write, review and train](../recipes/05-write-review-teach.md) |
 | [Paper to slide](paper-to-slide.md) | A paper as PDF | One highlight slide | [Highlight slides](../recipes/06-highlight-slides.md) |
 | [Wall summary](wall-summary.md) | Photos of one group's workshop wall | A summary to speak in two minutes | [Workshop report](workshop-report.md) |
+| [Find your own evaluators](own-evaluators.md) | The Commission's list of Horizon Europe evaluators and a list of your researchers | Your researchers who are on the list, with evidence | [Horizon Europe partner search](../recipes/08-horizon-partner-search.md) |
 | [Workshop report](workshop-report.md) | The summaries of all groups; optionally a transcript or minutes of the discussion | Themes, action items, owners and gaps | No recipe yet |
 
 ## Add a quick tool
