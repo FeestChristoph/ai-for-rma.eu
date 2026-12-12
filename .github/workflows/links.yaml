@@ -54,7 +54,8 @@ jobs:
       # 403 and 429 are bot mitigation, not rot, so they are accepted. The edit
       # link on every page is excluded: it is generated from the page itself
       # and cannot go stale, and checking one per page trips GitHub's rate
-      # limit.
+      # limit. LinkedIn answers automated requests with status 999, so its
+      # profile links are excluded too.
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
@@ -67,5 +68,6 @@ jobs:
             --root-dir ${{ github.workspace }}/site
             --exclude 'https://ai-for-rma\.eu'
             --exclude 'https://github\.com/FeestChristoph/ai-for-rma\.eu/edit/'
+            --exclude 'https://www\.linkedin\.com/'
             'site/**/*.html'
           fail: true
