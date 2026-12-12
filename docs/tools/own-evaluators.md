@@ -8,6 +8,7 @@ description: Find the researchers of your own institution on the Commission's pu
 Finds the researchers of your own institution on the Commission's list of Horizon Europe expert evaluators, so you can invite them to share their experience in your trainings.
 
 - **Input:** the Commission's list of expert evaluators (an Excel file), and a list of your institution's researchers.
+  The Commission publishes the list once a year on the Funding & Tenders Portal: under [Reference documents](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/how-to-participate/reference-documents;programCode=HORIZON?programmePeriod=2021-2027&frameworkProgramme=43108390), open "Experts lists" and download the latest year.
 - **Output:** a short table of probable matches, each with its evidence and a match status.
 - **Who can check it:** the grants office, with the institution's staff directory.
 
