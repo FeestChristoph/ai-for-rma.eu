@@ -9,7 +9,7 @@ The editors decide what is merged.
 
 ## Editors
 
-- Christoph Feest ([Helmholtz AI](https://www.helmholtz.ai/), [Helmholtz Munich](https://www.helmholtz-munich.de/))
+- [Christoph Feest](https://www.linkedin.com/in/christoph-feest-ai/) ([Helmholtz AI](https://www.helmholtz.ai/), [Helmholtz Munich](https://www.helmholtz-munich.de/))
 
 ## How changes happen
 

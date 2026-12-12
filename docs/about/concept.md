@@ -36,7 +36,7 @@ Most of the first recipes are adapted from [aiforscientists.eu](https://aiforsci
 Its structure, its rule and many of its recipes carry over to research management.
 Examples carried over from there are marked as coming from a research group.
 
-The site was started by Christoph Feest, managing director of Helmholtz AI.
+The site was started by [Christoph Feest](https://www.linkedin.com/in/christoph-feest-ai/), managing director of Helmholtz AI.
 It draws on discussions with colleagues in the EARMA thematic group [AI in Research Management](https://earma.org/thematic-group/ai-in-research-management/), and in the Helmholtz Association's project [AI in Administration and Management](https://haiflow.de).
 Some recipes come from the daily practice of the Helmholtz AI management team, hosted at Helmholtz Munich.
 
