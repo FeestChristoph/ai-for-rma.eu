@@ -9,7 +9,7 @@ stage: Implement with agents
 verifiability: Expert-checkable
 autonomy: Builds a profile from public data, scores topics from fetched portal data and drafts letters; never sends anything
 first_added: 2026-12-08
-last_reviewed: 2026-12-08
+last_reviewed: 2026-12-12
 skills:
   - name: horizon-europe-consortium-finder
     does: matches a researcher to open Horizon Europe topics, finds likely coordinators and drafts a pitch letter to each.
@@ -36,7 +36,7 @@ comments: true
 ## Summary
 
 A researcher who wants to join a Horizon Europe proposal needs two things: a topic that fits, and a coordinator who might take them on.
-Finding both means reading the open topics on the EU Funding & Tenders Portal and the record of past projects in CORDIS.
+Finding both means reading the open topics on the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals) and the record of past projects in [CORDIS](https://cordis.europa.eu/).
 An agent can build the researcher's profile, score the topics, find who coordinates projects in the theme, and draft a first letter to each candidate.
 Scripts fetch the calls and check them.
 An advisor and the researcher check the result and decide.
@@ -50,7 +50,7 @@ An advisor and the researcher check the result and decide.
    Check the keywords before you go on.
 3. A script fetches open and forthcoming topics from the EU Funding & Tenders Portal.
    The agent scores them against the profile and quotes each topic's expected outcomes word for word.
-4. A script analyses CORDIS data for the main theme of the shortlist: which organisations coordinate projects, how often, and with how much EU funding.
+4. A script analyses [CORDIS data](https://data.europa.eu/data/datasets/cordis-eu-research-projects-under-horizon-europe-2021-2027) for the main theme of the shortlist: which organisations coordinate projects, how often, and with how much EU funding.
 5. The agent drafts one letter to each of the three most likely coordinators.
    The researcher reviews, edits and sends them.
 6. Go through the shortlist with the researcher and choose a call.
@@ -97,5 +97,6 @@ An expert checks and approves every output before it is used: the topics, the br
 
 ## Change history
 
+- 2026-12-12: Links to the Funding & Tenders Portal, CORDIS and the CORDIS open data.
 - 2026-12-09: Every output is checked by an expert; policy briefing problem reworded, after review by the contributor. Credit and link to the original tool at the top of the page.
 - 2026-12-08: New recipe, contributed by Mads Lykke Berggreen from a research support office's own practice ([#13](https://github.com/FeestChristoph/ai-for-rma.eu/issues/13)).
