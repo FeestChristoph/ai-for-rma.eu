@@ -66,7 +66,7 @@ It should flag everything the manual check flagged.
 
 ## Examples
 
-- A team that awards consulting support to researchers checks every application formally before passing it to its consultants.
+- A team that awards support to researchers checks every application formally before passing it to its support team.
   It receives 5 to 10 applications a week.
   During a change of systems, the team did this check by hand, following a written protocol for deputies, at about 15 minutes per application.
   Deputies needed time to interpret the criteria and dependencies, and occasional mistakes caused follow-up work.
