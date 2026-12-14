@@ -70,7 +70,7 @@ It should flag everything the manual check flagged.
   It receives 5 to 10 applications a week.
   During a change of systems, the team did this check by hand, following a written protocol for deputies, at about 15 minutes per application.
   Deputies needed time to interpret the criteria and dependencies, and occasional mistakes caused follow-up work.
-  The team turned the protocol into an agent in Microsoft Copilot Studio, using only the instructions field.
+  The team turned the protocol into an agent in a no-code agent builder such as Copilot Studio or Claude Code, using only written instructions.
   Building and testing it took less time than a week of manual checks.
   The team tested it on applications that had already been checked by hand.
   Checking now takes about 5 minutes per application.
