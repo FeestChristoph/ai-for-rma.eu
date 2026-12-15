@@ -86,6 +86,7 @@ The agent judges only from the profiles; a lab that is missing from the profiles
   Managers see the profiles on a shared page, with search, filters and exports to Excel, Markdown and JSON.
   The first use was a company's partnering request, not a public call.
   That is why each profile now also lists the industry sectors it fits.
+  A first partnering request suits this well: the stakes are low, and the profiles use only published information, so nothing undisclosed is given away.
 
 ## Known problems
 

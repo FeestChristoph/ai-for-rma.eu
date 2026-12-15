@@ -22,7 +22,7 @@ steps:
 - For junior labs, add first-author papers and mark those from before the own group as early work.
 - In fields where author order says little, keep corresponding-author and small-team papers, name collaborations instead of listing their papers, and flag the profile for review.
 - Choose at most 25 papers so that every research line is covered.
-- Write the profile from the abstracts, the lab page and any highlight the PI chose, leaving a field empty rather than guessing.
+- Write the profile from the abstracts and the lab page, leaving a field empty rather than guessing.
 - Assign the funder categories from the fixed lists.
 - Flag the profile for review when there are fewer than three lab papers, when the identity is unclear, or when author order does not show who led the work.
 - On a rebuild, keep notes, corrected affiliations and the PI's confirmation.
