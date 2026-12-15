@@ -84,7 +84,7 @@ The agent judges only from the profiles; a lab that is missing from the profiles
   A scheduled task builds six labs per run and starts itself again while labs are waiting, so all 49 were built in one evening, at about 1.5 minutes per lab.
   Profiles are refreshed once a month, adding only papers published since the last build.
   Managers see the profiles on a shared page, with search, filters and exports to Excel, Markdown and JSON.
-  The first use was a pharmaceutical company's request for partners, not a public call.
+  The first use was a company's partnering request, not a public call.
   That is why each profile now also lists the industry sectors it fits.
 
 ## Known problems
@@ -96,14 +96,15 @@ The agent judges only from the profiles; a lab that is missing from the profiles
 - In high-energy physics, large astronomy and consortium studies, author order says little.
   Keep corresponding-author and small-team papers, name collaborations instead of listing their papers, and ask the PI to confirm.
   Clinical and medical genetics do not belong here: last authorship there means what it usually means.
+- In wet-lab fields, papers often appear up to two years after the work was done.
+  A profile from recent papers can lag behind what the lab does now.
+  The PI's confirmation and the lab page close the gap.
 - Junior labs look broader than established labs, because their first-author papers count.
   This is expected.
 - Network settings may block literature databases such as OpenAlex and Crossref.
   Citation counts and coverage of machine-learning venues are then weaker.
 - An export from the institution's database is a snapshot.
   Load a newer one from time to time.
-- A task that restarts itself finds itself by its name.
-  Renaming it, or creating a second task with the same name, breaks a long build.
 
 <!-- RECIPE_SKILLS -->
 
