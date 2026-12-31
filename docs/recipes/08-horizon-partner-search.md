@@ -9,7 +9,7 @@ stage: Implement with agents
 verifiability: Expert-checkable
 autonomy: Builds a profile from public data, scores topics from fetched portal data and drafts letters; never sends anything
 first_added: 2026-12-08
-last_reviewed: 2026-12-12
+last_reviewed: 2026-12-29
 skills:
   - name: horizon-europe-consortium-finder
     does: matches a researcher to open Horizon Europe topics, finds likely coordinators and drafts a pitch letter to each.
@@ -78,6 +78,10 @@ An expert checks and approves every output before it is used: the topics, the br
   It is too early to say how many proposals came of it.
   Contributed by Mads Lykke Berggreen ([Horizon Europe Consortium Finder](https://github.com/madsberggreen/Horizon-Europe-Consortium-Finder)).
 
+- A reader of this page tried the same plugin and called the results excellent.
+  The free version of Claude was enough for one researcher before it reached its usage limit.
+  Reported in a comment, without details of the setting or the checks made.
+
 ## Known problems
 
 - When the portal could not be reached, the agent invented calls, or filled gaps from web search and its own knowledge.
@@ -97,6 +101,7 @@ An expert checks and approves every output before it is used: the topics, the br
 
 ## Change history
 
+- 2026-12-29: Second example, from a reader who tried the plugin on the free version of Claude.
 - 2026-12-12: Links to the Funding & Tenders Portal, CORDIS and the CORDIS open data.
 - 2026-12-09: Every output is checked by an expert; policy briefing problem reworded, after review by the contributor. Credit and link to the original tool at the top of the page.
 - 2026-12-08: New recipe, contributed by Mads Lykke Berggreen from a research support office's own practice ([#13](https://github.com/FeestChristoph/ai-for-rma.eu/issues/13)).
