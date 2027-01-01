@@ -19,7 +19,7 @@ uv run mkdocs build --strict   # fails on broken internal links
 
 ## Conventions
 
-[CLAUDE.md](CLAUDE.md) is the source for recipe and skill frontmatter, page structure and the writing rules.
+[AGENTS.md](AGENTS.md) is the source for recipe and skill frontmatter, page structure and the writing rules.
 Follow it by hand or give it to an agent.
 
 ## Branches and pull requests
