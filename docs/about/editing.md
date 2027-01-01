@@ -45,15 +45,15 @@ Most issues end in a pull request that changes the site.
 ## Turn a proposal into a page
 
 New recipes, quick tools and skill briefs are drafted by an agent, such as Claude, and reviewed by an editor.
-The file [CLAUDE.md](https://github.com/FeestChristoph/ai-for-rma.eu/blob/main/CLAUDE.md) in the repository tells the agent the format, the order of sections and the writing rules.
+The file [AGENTS.md](https://github.com/FeestChristoph/ai-for-rma.eu/blob/main/AGENTS.md) in the repository tells the agent the format, the order of sections and the writing rules.
 Pages written by hand drift from that format.
 
 **If you have an agent with access to the repository**, give it this instruction:
 
 ```text
-Read CLAUDE.md in this repository.
+Read AGENTS.md in this repository.
 Turn issue #<number> into a new <recipe | quick tool | skill brief>,
-following the format in CLAUDE.md. Set the status to draft.
+following the format in AGENTS.md. Set the status to draft.
 Add it to the navigation, run the strict build, and open a pull request
 that links the issue.
 ```

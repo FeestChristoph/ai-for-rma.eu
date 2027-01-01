@@ -16,7 +16,7 @@ uv run mkdocs build --strict # run before every PR
 
 Built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
 Recipe pages are in `docs/recipes/NN-slug.md`, skill briefs in `docs/skills/<name>.md`.
-Page structure, frontmatter and writing rules are in [CLAUDE.md](CLAUDE.md).
+Page structure, frontmatter and writing rules are in [AGENTS.md](AGENTS.md).
 
 ## Contributing
 
